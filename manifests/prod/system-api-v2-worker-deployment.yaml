@@ -1,0 +1,44 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: system-api-v2-worker
+  labels:
+    app: system-api-v2-worker
+    io.kompose.service: system-api-v2-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      io.kompose.service: system-api-v2-worker
+  template:
+    metadata:
+      labels:
+        app: system-api-v2-worker
+        io.kompose.service: system-api-v2-worker
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+        azure.workload.identity/use: 'true'
+    spec:
+      serviceAccountName: system-api-v2
+      containers:
+        - name: system-api-v2-worker
+          # MY_NEW_BRAND: Seller registry removed; replace this fail-closed placeholder with your own registry.
+          image: REPLACE_WITH_YOUR_REGISTRY/system-api-v2:latest
+          imagePullPolicy: Always
+          # The worker has its own entry; the image's default CMD (dist/main) would start the API.
+          command: ['node', 'apps/system-api-v2/dist/worker/campaign-worker']
+          envFrom:
+            - secretRef:
+                name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          env:
+            - name: DB_RUN_MIGRATIONS
+              value: 'false'
+          # No ports/HTTP probes — headless BullMQ consumer (no server). The kubelet restarts the
+          # container if the process exits.
+          resources:
+            requests:
+              memory: '256Mi'
+              cpu: '250m'
+            limits:
+              memory: '512Mi'
+              cpu: '500m'

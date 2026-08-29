@@ -1,0 +1,5 @@
+#!/bin/sh
+
+echo "Running py node manager server"
+
+./env/bin/python node_manager.py

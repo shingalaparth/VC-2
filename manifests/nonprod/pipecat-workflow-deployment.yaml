@@ -1,0 +1,63 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pipecat-workflow
+  labels:
+    io.kompose.service: pipecat-workflow
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 0
+  selector:
+    matchLabels:
+      io.kompose.service: pipecat-workflow
+  template:
+    metadata:
+      labels:
+        app: pipecat-workflow
+        io.kompose.service: pipecat-workflow
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    spec:
+      containers:
+        - name: pipecat-workflow
+          # MY_NEW_BRAND: Seller registry removed; replace this fail-closed placeholder with your own registry.
+          image: REPLACE_WITH_YOUR_REGISTRY/pipecat-workflow:latest
+          imagePullPolicy: Always
+          env:
+            - name: APP_PORT
+              valueFrom:
+                secretKeyRef:
+                  name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+                  key: PIPECAT_WORKFLOW_APP_PORT
+            - name: SYSTEM_API_BASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+                  key: SYSTEM_API_INTERNAL_BASE_URL
+            # MY_NEW_BRAND: The legacy service-specific token name was replaced by the single required INTERNAL_ACCESS_TOKEN.
+            - name: INTERNAL_ACCESS_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+                  key: INTERNAL_ACCESS_TOKEN
+          envFrom:
+            - secretRef:
+                name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          ports:
+            - containerPort: 8084
+          readinessProbe:
+            tcpSocket:
+              port: 8084
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            tcpSocket:
+              port: 8084
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3

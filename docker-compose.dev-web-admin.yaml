@@ -1,0 +1,28 @@
+# Vite dev server (HMR) for web-admin — avoids rebuilding Dockerfile.web-admin on every UI change.
+#
+# Recommended (fastest): run the API stack with compose, then on the host:
+#   pnpm install
+#   pnpm dev:web-admin
+# Point apps/web-admin/.env at your API, e.g. VITE_SYSTEM_API_BASE_URL=http://localhost:<SYSTEM_API_PORT>
+#
+# Optional — Vite in Docker (bind-mounts repo; stop the prod `web-admin` service if ports clash):
+#   docker compose -f docker-compose.dev-web-admin.yaml --profile dev-web-admin up web-admin-dev
+#
+services:
+  web-admin-dev:
+    profiles: [dev-web-admin]
+    image: node:22-bookworm-slim
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    ports:
+      - '${WEB_ADMIN_APP_PORT:-7021}:${WEB_ADMIN_WEB_SERVER_PORT:-7021}'
+    environment:
+      NODE_ENV: development
+      APP_PORT: ${WEB_ADMIN_WEB_SERVER_PORT:-7021}
+      WEB_ADMIN_WEB_SERVER_PORT: ${WEB_ADMIN_WEB_SERVER_PORT:-7021}
+      # MY_NEW_BRAND: Browser development defaults to the standalone local System API.
+      VITE_SYSTEM_API_BASE_URL: ${SYSTEM_API_PUBLIC_BASE_URL:-http://localhost:7022}
+      VITE_DEV_HOST: '1'
+      VITE_WATCH_POLL: '1'
+    command: ['/bin/sh', '/workspace/.docker/apps/web-admin/dev-entrypoint.sh']

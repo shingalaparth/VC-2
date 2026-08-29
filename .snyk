@@ -1,0 +1,11 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore: {}
+patch: {}
+exclude:
+  global:
+    - .docker/**/*
+    - apps/system-api-v2/**/*.spec.ts
+    - apps/openai-services/src/app.ts
+    - packages/shared/src/database/migrations/test/*

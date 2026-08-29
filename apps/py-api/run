@@ -1,0 +1,14 @@
+#!/bin/sh
+
+# Check if APP_PORT is set  
+if [ -z "$APP_PORT" ]; then  
+    echo "APP_PORT is not set. Loading from .env file..."  
+    # Load environment variables from .env file  
+    export $(grep -v '^#' .env | xargs)
+fi 
+
+echo "Running py API flask server at port ${APP_PORT}"
+#./env/bin/python app.py
+./env/bin/gunicorn -w 1 -b 0.0.0.0:${APP_PORT} --timeout 200 app:app
+
+

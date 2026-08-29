@@ -1,0 +1,15 @@
+{
+  "room_name": "REPLACE_WITH_ROOM_NAME",
+  "audio_only": true,
+  "file_outputs": [
+    {
+      "filepath": "recordings/{room_name}-{time}.ogg",
+      "file_type": 2,
+      "azure": {
+        "account_name": "YOUR_STORAGE_ACCOUNT",
+        "account_key": "YOUR_ACCOUNT_KEY",
+        "container_name": "YOUR_CONTAINER"
+      }
+    }
+  ]
+}

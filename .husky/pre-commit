@@ -1,0 +1,5 @@
+echo "Wait for pre-commit actions to complete"
+
+pnpm type:check
+pnpm lint
+pnpm format

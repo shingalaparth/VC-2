@@ -1,0 +1,4 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable reference to an unrecognized private-registry deployment.
+# The former registry, image names, endpoints, credentials, tenant data, and linked infrastructure names were removed.
+# Original high-level service layout: Redis, MongoDB, Selenium, web admin, system API, optional LLM service,
+# Python API, and telephony bridge on one private network. Use docker-compose.prod.yaml for standalone deployment.

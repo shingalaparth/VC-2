@@ -1,0 +1,9 @@
+# Twilio Inbound trunk example (apply via LiveKit SIP API / CLI as your workflow expects).
+trunk:
+  name: Twilio Inbound
+  numbers:
+    - '+14702647740'
+  inbound_addresses:
+    - '54.244.51.0/24'
+    - '198.143.191.0/24'
+  krisp_enabled: true

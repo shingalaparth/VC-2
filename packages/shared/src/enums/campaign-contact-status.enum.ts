@@ -1,0 +1,9 @@
+export enum CampaignContactStatus {
+  PENDING = 'PENDING',
+  DIALING = 'DIALING',
+  ANSWERED = 'ANSWERED',
+  COMPLETED = 'COMPLETED',
+  VOICEMAIL = 'VOICEMAIL',
+  NO_ANSWER = 'NO_ANSWER',
+  FAILED = 'FAILED',
+}

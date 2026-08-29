@@ -1,0 +1,21 @@
+FROM python:3.11-slim
+
+ENV WORKDIR="/home/python/app/apps/py-api"
+WORKDIR ${WORKDIR}
+
+RUN groupadd -r python && useradd -r -g python python
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY apps/py-api .
+RUN ./install
+
+EXPOSE 5000
+
+RUN chown -R python:python /home/python
+
+USER python
+
+CMD ["/bin/sh", "/home/python/app/apps/py-api/run"]

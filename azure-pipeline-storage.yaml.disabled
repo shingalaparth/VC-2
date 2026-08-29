@@ -1,0 +1,4 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable reference to the seller's storage pipeline.
+# Original logic: install Terraform, initialize state, import an existing storage account if applicable,
+# plan with the selected environment tfvars, require approval, apply, and publish a redacted summary.
+# Rebuild this only with your own service connection, subscription, state backend, resource group, and storage names.

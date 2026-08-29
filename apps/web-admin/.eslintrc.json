@@ -1,0 +1,9 @@
+{
+  "root": true,
+  "extends": ["@repo/eslint-config/vitejs.js"],
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "project": ["./tsconfig.app.json"]
+  },
+  "ignorePatterns": ["dist", "node_modules", "vite.config.ts", "vite.config.js"]
+}

@@ -1,0 +1,1 @@
+export { bootstrapReactApp } from './bootstrap';

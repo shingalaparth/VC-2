@@ -1,0 +1,23 @@
+/node_modules
+
+# OS
+.DS_Store
+
+.env
+.env.*
+
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+.dccache
+
+# Certificates
+*.jks
+*.pem
+*.crt
+*.key

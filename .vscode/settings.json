@@ -1,0 +1,32 @@
+{
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ],
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/*/**": true,
+    "**/dist/*/**": true,
+    "**/.dist/*/**": true,
+    "**/coverage/*/**": true,
+    "**/.turbo/*/**": true
+  },
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "_comment_MY_NEW_BRAND": "MY_NEW_BRAND: Former-owner spelling-dictionary branding was removed.",
+  "cSpell.words": [
+    "arcas",
+    "Deepgram",
+    "Dids",
+    "Elevenlabs",
+    "healthcheck",
+    "Iconify",
+    "llms",
+    "sequelizerc",
+    "stts",
+    "tanstack",
+    "ttss",
+    "VITE"
+  ]
+}

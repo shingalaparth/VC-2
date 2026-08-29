@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: job-scheduler-service
+  annotations:
+    service.beta.kubernetes.io/azure-load-balancer-internal: 'true'
+    service.beta.kubernetes.io/azure-load-balancer-internal-subnet: 'aks-nprdaiks01-24783683-vmss'
+spec:
+  type: ClusterIP
+  ports:
+    - port: 7024
+      targetPort: 7024
+      protocol: TCP
+  selector:
+    app: job-scheduler-service

@@ -1,0 +1,3 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable Kubernetes cleanup helper reference.
+# Original logic: authenticate to the selected owner-controlled cluster, remove application workloads,
+# remove temporary configuration, and verify remaining resources. Recreate only with explicit safeguards.

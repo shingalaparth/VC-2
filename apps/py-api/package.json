@@ -1,0 +1,27 @@
+{
+  "name": "py-api",
+  "version": "0.0.1",
+  "description": "",
+  "author": "",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "install": "./install",
+    "build": "./install",
+    "format": "",
+    "dev": "./run",
+    "dev:nm": "./run.node_manager",
+    "start": "./run",
+    "start:dev": "./run",
+    "start:debug": "./run",
+    "start:prod": "./run",
+    "lint": "",
+    "test:disabled": "",
+    "test:watch": "",
+    "test:cov": "",
+    "test:debug": "",
+    "test:e2e": ""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

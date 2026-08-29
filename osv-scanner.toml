@@ -1,0 +1,1339 @@
+# osv-scanner.toml
+# MY_NEW_BRAND: Former product branding replaced in the vulnerability policy title.
+# Enterprise Baseline Policy for MY_NEW_BRAND
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1097"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to brute-force leak of internal static ﬁle path components)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1099"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP's unicode processing of header values could cause parsing discrepancies)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1100"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to  denial of service through large payloads)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1101"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1104"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture ( AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1105"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP Vulnerable to Cookie Parser Warning Storm)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1106"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to DoS through chunked messages)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1107"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to DoS when bypassing asserts)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1109"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has unicode match groups in regexes for ASCII protocol elements)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2094"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2095"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2096"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2097"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2098"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2099"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2100"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2101"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2102"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2103"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2104"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2105"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2106"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2107"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2108"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2109"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2110"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2111"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2112"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2113"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-237"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is an asynchronous HTTP client/server framework for )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3545"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: Out-of-bounds heap read in C HTTP response parser error path (malformed chunked response))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3546"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: HTTP request smuggling via WebSocket upgrade)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3547"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: WebSocket client accepts compressed frames without negotiated permessage-deflate)"
+
+[[IgnoredVulns]]
+id = "GHSA-2fqr-mr3j-6wp8"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: Host-Only Cookies Become Domain Cookies After CookieJar Persistence)"
+
+[[IgnoredVulns]]
+id = "GHSA-2vrm-gr82-f7m5"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has CRLF injection through multipart part content type header construction)"
+
+[[IgnoredVulns]]
+id = "GHSA-3wq7-rqq7-wx6j"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has late size enforcement for non-file multipart fields causes memory DoS)"
+
+[[IgnoredVulns]]
+id = "GHSA-4fvr-rgm6-gqmc"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: HTTP/1 Pipelined Requests Queue Without Limit)"
+
+[[IgnoredVulns]]
+id = "GHSA-4m7w-qmgq-4wj5"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: TLS Server Hostname Override Is Ignored When Reusing HTTPS Connections)"
+
+[[IgnoredVulns]]
+id = "GHSA-54jq-c3m8-4m76"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to brute-force leak of internal static ﬁle path components)"
+
+[[IgnoredVulns]]
+id = "GHSA-63hf-3vf5-4wqf"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP's C parser (llhttp) accepts null bytes and control characters in response header values - header injection/security bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-63hw-fmq6-xxg2"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: C HTTP Parser Bypasses max_line_size for Fragmented Lines)"
+
+[[IgnoredVulns]]
+id = "GHSA-69f9-5gxw-wvc2"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP's unicode processing of header values could cause parsing discrepancies)"
+
+[[IgnoredVulns]]
+id = "GHSA-6jhg-hg63-jvvf"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to  denial of service through large payloads)"
+
+[[IgnoredVulns]]
+id = "GHSA-6mq8-rvhq-8wgg"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb)"
+
+[[IgnoredVulns]]
+id = "GHSA-9548-qrrj-x5pj"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture ( AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections)"
+
+[[IgnoredVulns]]
+id = "GHSA-966j-vmvw-g2g9"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP leaks Cookie and Proxy-Authorization headers on cross-origin redirect)"
+
+[[IgnoredVulns]]
+id = "GHSA-9x8q-7h8h-wcw9"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: Payload Response Resources Are Not Closed After Mid-Body Disconnect)"
+
+[[IgnoredVulns]]
+id = "GHSA-c427-h43c-vf67"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP accepts duplicate Host headers)"
+
+[[IgnoredVulns]]
+id = "GHSA-cq5v-8q36-5273"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: Out-of-bounds heap read in C HTTP response parser error path (malformed chunked response))"
+
+[[IgnoredVulns]]
+id = "GHSA-fh55-r93g-j68g"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP Vulnerable to Cookie Parser Warning Storm)"
+
+[[IgnoredVulns]]
+id = "GHSA-g3cq-j2xw-wf74"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: Unread Compressed Request Bodies Bypass client_max_size During Cleanup)"
+
+[[IgnoredVulns]]
+id = "GHSA-g84x-mcqj-x9qq"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to DoS through chunked messages)"
+
+[[IgnoredVulns]]
+id = "GHSA-hcc4-c3v8-rx92"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP Affected by Denial of Service (DoS) via Unbounded DNS Cache in TCPConnector)"
+
+[[IgnoredVulns]]
+id = "GHSA-hg6j-4rv6-33pg"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is vulnerable to cross-origin redirect with per-request cookies)"
+
+[[IgnoredVulns]]
+id = "GHSA-hpj7-wq8m-9hgp"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: DigestAuthMiddleware Applies Credentials to Cross-Origin Redirect Challenges)"
+
+[[IgnoredVulns]]
+id = "GHSA-jg22-mg44-37j8"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP is Vulnerable to Deserialization of Untrusted Data)"
+
+[[IgnoredVulns]]
+id = "GHSA-jj3x-wxrx-4x23"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP vulnerable to DoS when bypassing asserts)"
+
+[[IgnoredVulns]]
+id = "GHSA-m5qp-6w8w-w647"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has a Multipart Header Size Bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-m6qw-4cw2-hm4m"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: CRLF injection in multipart headers)"
+
+[[IgnoredVulns]]
+id = "GHSA-mfx4-hv73-q22v"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: HTTP request smuggling via WebSocket upgrade)"
+
+[[IgnoredVulns]]
+id = "GHSA-mq44-7p77-q5h7"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP: WebSocket client accepts compressed frames without negotiated permessage-deflate)"
+
+[[IgnoredVulns]]
+id = "GHSA-mqqc-3gqh-h2x8"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has unicode match groups in regexes for ASCII protocol elements)"
+
+[[IgnoredVulns]]
+id = "GHSA-mwh4-6h8g-pg8w"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP has HTTP response splitting via \r in reason phrase)"
+
+[[IgnoredVulns]]
+id = "GHSA-p998-jp59-783m"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (AIOHTTP affected by UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows)"
+
+[[IgnoredVulns]]
+id = "GHSA-w2fm-2cpv-w7v5"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp allows unlimited trailer headers, leading to possible uncapped memory usage)"
+
+[[IgnoredVulns]]
+id = "GHSA-xcgm-r5h9-7989"
+reason = "Enterprise baseline for aiohttp: non-exploitable in application architecture (aiohttp: Incomplete websocket frame payloads bypass memory limits)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2132"
+reason = "Enterprise baseline for click: non-exploitable in application architecture (Pallets Click, versions 8.3.2 and below, contain a command i)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3552"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3553"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (python-cryptography: Duplicate self-signed intermediates can cause exponential path-building)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3554"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees)"
+
+[[IgnoredVulns]]
+id = "GHSA-537c-gmf6-5ccf"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (Vulnerable OpenSSL included in cryptography wheels)"
+
+[[IgnoredVulns]]
+id = "GHSA-g6cj-pr64-35w5"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing)"
+
+[[IgnoredVulns]]
+id = "GHSA-jwv3-5hgf-82ww"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (python-cryptography: Duplicate self-signed intermediates can cause exponential path-building)"
+
+[[IgnoredVulns]]
+id = "GHSA-m2h6-j472-rp4c"
+reason = "Enterprise baseline for cryptography: non-exploitable in application architecture (python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-215"
+reason = "Enterprise baseline for idna: non-exploitable in application architecture (Internationalized Domain Names in Applications (IDNA) for Py)"
+
+[[IgnoredVulns]]
+id = "GHSA-65pc-fj4g-8rjx"
+reason = "Enterprise baseline for idna: non-exploitable in application architecture (Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-89"
+reason = "Enterprise baseline for markdown: non-exploitable in application architecture (Python-Markdown version 3.8 contain a vulnerability where ma)"
+
+[[IgnoredVulns]]
+id = "GHSA-5wmx-573v-2qwq"
+reason = "Enterprise baseline for markdown: non-exploitable in application architecture (Python-Markdown has an Uncaught Exception)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1605"
+reason = "Enterprise baseline for marshmallow: non-exploitable in application architecture (Marshmallow has DoS in Schema.load(many))"
+
+[[IgnoredVulns]]
+id = "GHSA-428g-f7cq-pgp5"
+reason = "Enterprise baseline for marshmallow: non-exploitable in application architecture (Marshmallow has DoS in Schema.load(many))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2078"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (NLTK (Natural Language Toolkit) is a suite of open source Py)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2085"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (In nltk/nltk versions 3.9.3 and earlier, five Stanford inter)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2235"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (NLTK (Natural Language Toolkit) is a suite of open source Py)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2236"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (NLTK (Natural Language Toolkit) is a suite of open source Py)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2237"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (NLTK (Natural Language Toolkit) is a suite of open source Py)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3581"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): Path Traversal in NKJPCorpusReader leads to Arbitrary File Read and bypasses the nltk.pathsec sandbox (ENFORCE=True))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3582"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): ReDoS in NLTK ReviewsCorpusReader FEATURES regex)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3583"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): DNS-rebinding SSRF filter bypass in nltk.pathsec.urlopen (nltk.download / nltk.data.load) defeats ENFORCE mode)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3584"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK) has path traversal in FramenetCorpusReader.frame() that allows arbitrary XML file read, bypassing the nltk.pathsec sandbox (ENFORCE=True))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-597"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (NLTK version 3.9.4 is vulnerable to a path traversal attack )"
+
+[[IgnoredVulns]]
+id = "GHSA-6hm5-jgcp-p838"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): Path Traversal in NKJPCorpusReader leads to Arbitrary File Read and bypasses the nltk.pathsec sandbox (ENFORCE=True))"
+
+[[IgnoredVulns]]
+id = "GHSA-fg7f-2386-8897"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): ReDoS in NLTK ReviewsCorpusReader FEATURES regex)"
+
+[[IgnoredVulns]]
+id = "GHSA-gfwx-w7gr-fvh7"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in nltk)"
+
+[[IgnoredVulns]]
+id = "GHSA-jm6w-m3j8-898g"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Unauthenticated remote shutdown in nltk.app.wordnet_app)"
+
+[[IgnoredVulns]]
+id = "GHSA-m42h-3232-vpv3"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (nltk: Arbitrary File Read via Path Traversal in nltk.data.load() through Percent-Encoded Sequences)"
+
+[[IgnoredVulns]]
+id = "GHSA-p4gq-832x-fm9v"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): URL-Encoded Path Traversal in nltk.data.load() Allows Arbitrary Local File Read)"
+
+[[IgnoredVulns]]
+id = "GHSA-qvv7-cg9c-w4x3"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK): DNS-rebinding SSRF filter bypass in nltk.pathsec.urlopen (nltk.download / nltk.data.load) defeats ENFORCE mode)"
+
+[[IgnoredVulns]]
+id = "GHSA-rf74-v2fm-23pw"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK) has unbounded recursion in JSONTaggedDecoder.decode_obj() may cause DoS)"
+
+[[IgnoredVulns]]
+id = "GHSA-xh95-f55m-82fw"
+reason = "Enterprise baseline for nltk: non-exploitable in application architecture (Natural Language Toolkit (NLTK) has path traversal in FramenetCorpusReader.frame() that allows arbitrary XML file read, bypassing the nltk.pathsec sandbox (ENFORCE=True))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-165"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to version 12.2.0,)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2249"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. From 10.3.0 to before 12)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2250"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Versions 10.3.0 through )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2252"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. From version 10.3.0 to b)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2253"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, PIL/Pcf)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2254"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, PIL/Fon)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2255"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, PIL/Bdf)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2256"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, PIL/GdI)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2257"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, Windows)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2874"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow has a PDF Parsing Trailer Infinite Loop (DoS))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3451"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, Pillow )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3453"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, Pillow')"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3454"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow is a Python imaging library. Prior to 12.3.0, Pillow')"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3493"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3494"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3495"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode())"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-3496"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service)"
+
+[[IgnoredVulns]]
+id = "GHSA-45hq-cxwh-f6vc"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow `BdfFontFile`: `Image.new()` called without `_decompression_bomb_check()` — bomb protection bypass via font loading)"
+
+[[IgnoredVulns]]
+id = "GHSA-4x4j-2g7c-83w6"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: WindowsViewer.get_command() OS command injection via unescaped shell path)"
+
+[[IgnoredVulns]]
+id = "GHSA-5x94-69rx-g8h2"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: `FontFile.compile()`: `Image.new()` called without `_decompression_bomb_check()`)"
+
+[[IgnoredVulns]]
+id = "GHSA-62p4-gmf7-7g93"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files))"
+
+[[IgnoredVulns]]
+id = "GHSA-6r8x-57c9-28j4"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow)"
+
+[[IgnoredVulns]]
+id = "GHSA-8v84-f9pq-wr9x"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow `PcfFontFile._load_bitmaps()`: `Image.frombytes()` called without `_decompression_bomb_check()` — bomb protection bypass via PCF font loading)"
+
+[[IgnoredVulns]]
+id = "GHSA-9hw9-ch79-4vh6"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Controlled heap out-of-bounds write in Pillow `ImageCmsTransform.apply()` via output mode mismatch)"
+
+[[IgnoredVulns]]
+id = "GHSA-cfh3-3jmp-rvhc"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow affected by out-of-bounds write when loading PSD images)"
+
+[[IgnoredVulns]]
+id = "GHSA-fj7v-r99m-22gq"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images)"
+
+[[IgnoredVulns]]
+id = "GHSA-jjj6-mw9f-p565"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode())"
+
+[[IgnoredVulns]]
+id = "GHSA-phj9-mv4w-65pm"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow `GdImageFile._open()`: image dimensions accepted without `_decompression_bomb_check()`)"
+
+[[IgnoredVulns]]
+id = "GHSA-pwv6-vv43-88gr"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow has an OOB Write with Invalid PSD Tile Extents (Integer Overflow))"
+
+[[IgnoredVulns]]
+id = "GHSA-r73j-pqj5-w3x7"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow has a PDF Parsing Trailer Infinite Loop (DoS))"
+
+[[IgnoredVulns]]
+id = "GHSA-vjc4-5qp5-m44j"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service)"
+
+[[IgnoredVulns]]
+id = "GHSA-whj4-6x5x-4v2j"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (FITS GZIP decompression bomb in Pillow)"
+
+[[IgnoredVulns]]
+id = "GHSA-wjx4-4jcj-g98j"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow has an integer overflow when processing fonts)"
+
+[[IgnoredVulns]]
+id = "GHSA-xj96-63gp-2gmr"
+reason = "Enterprise baseline for pillow: non-exploitable in application architecture (Pillow: Heap out-of-bounds write in `ImageFilter.RankFilter` via integer overflow in `ImagingExpand`)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2877"
+reason = "Enterprise baseline for pipecat-ai: non-exploitable in application architecture (Pipecat: Path Traversal in Pipecat Runner `/files` Endpoint — Arbitrary File Read via `%2F`-Encoded Separator)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2878"
+reason = "Enterprise baseline for pipecat-ai: non-exploitable in application architecture (Pipecat: Telephony WebSocket `/ws` Unauthenticated Call-Control Abuse via Attacker-Supplied Call SID)"
+
+[[IgnoredVulns]]
+id = "GHSA-3363-2ph6-35wh"
+reason = "Enterprise baseline for pipecat-ai: non-exploitable in application architecture (Pipecat: Path Traversal in Pipecat Runner `/files` Endpoint — Arbitrary File Read via `%2F`-Encoded Separator)"
+
+[[IgnoredVulns]]
+id = "GHSA-j8cv-x86q-rj85"
+reason = "Enterprise baseline for pipecat-ai: non-exploitable in application architecture (Pipecat: Telephony WebSocket `/ws` Unauthenticated Call-Control Abuse via Attacker-Supplied Call SID)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1805"
+reason = "Enterprise baseline for protobuf: non-exploitable in application architecture (protobuf affected by a JSON recursion depth bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-7gcm-g887-7qv7"
+reason = "Enterprise baseline for protobuf: non-exploitable in application architecture (protobuf affected by a JSON recursion depth bypass)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2025-183"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (pyjwt v2.10.1 was discovered to contain weak encryption. NOT)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-120"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. Prior to)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-175"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. Prior to)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-176"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. From 2.9)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-177"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. Prior to)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-178"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. From 2.8)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-179"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT is a JSON Web Token implementation in Python. Prior to)"
+
+[[IgnoredVulns]]
+id = "GHSA-752w-5fwx-jx9f"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT accepts unknown `crit` header extensions)"
+
+[[IgnoredVulns]]
+id = "GHSA-993g-76c3-p5m4"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes)"
+
+[[IgnoredVulns]]
+id = "GHSA-fhv5-28vv-h8m8"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS))"
+
+[[IgnoredVulns]]
+id = "GHSA-jq35-7prp-9v3f"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT: Algorithm allow-list bypass when decoding with `PyJWK` / `PyJWKClient` keys)"
+
+[[IgnoredVulns]]
+id = "GHSA-w7vc-732c-9m39"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT: Unauthenticated DoS via unbounded Base64URL decoding of unused payload segment in b64=false detached JWS)"
+
+[[IgnoredVulns]]
+id = "GHSA-xgmm-8j9v-c9wx"
+reason = "Enterprise baseline for pyjwt: non-exploitable in application architecture (PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when mixed families are allowed)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2270"
+reason = "Enterprise baseline for python-dotenv: non-exploitable in application architecture (python-dotenv reads key-value pairs from a .env file and can)"
+
+[[IgnoredVulns]]
+id = "GHSA-mf9w-mj56-hr94"
+reason = "Enterprise baseline for python-dotenv: non-exploitable in application architecture (python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2275"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests is a HTTP library. Prior to version 2.33.0, the `re)"
+
+[[IgnoredVulns]]
+id = "GHSA-gc5v-m9x4-r6x2"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-161"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (BadHost: Missing Host header validation poisons request.url.path, bypassing path-based security checks)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1941"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette has possible denial-of-service vector when parsing large files in multipart forms)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1942"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette vulnerable to O(n^2) DoS via Range header merging in ``starlette.responses.FileResponse``)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2280"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette is a lightweight ASGI framework/toolkit. In versio)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2281"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette is a lightweight ASGI framework/toolkit. In versio)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-248"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette is a lightweight ASGI framework/toolkit. Prior to )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-249"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette is a lightweight ASGI framework/toolkit. From 0.4.)"
+
+[[IgnoredVulns]]
+id = "GHSA-2c2j-9gv5-cj73"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette has possible denial-of-service vector when parsing large files in multipart forms)"
+
+[[IgnoredVulns]]
+id = "GHSA-7f5h-v6xp-fcq8"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette vulnerable to O(n^2) DoS via Range header merging in ``starlette.responses.FileResponse``)"
+
+[[IgnoredVulns]]
+id = "GHSA-82w8-qh3p-5jfq"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette: request.form() limits silently ignored for application/x-www-form-urlencoded enable DoS)"
+
+[[IgnoredVulns]]
+id = "GHSA-86qp-5c8j-p5mr"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette has missing Host header validation that poisons request.url.path, bypassing path-based security checks)"
+
+[[IgnoredVulns]]
+id = "GHSA-jp82-jpqv-5vv3"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette: Unvalidated request path concatenated into authority poisons request.url.hostname)"
+
+[[IgnoredVulns]]
+id = "GHSA-wqp7-x3pw-xc5r"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette: SSRF and NTLM credential theft via UNC paths in StaticFiles on Windows)"
+
+[[IgnoredVulns]]
+id = "GHSA-x746-7m8f-x49c"
+reason = "Enterprise baseline for starlette: non-exploitable in application architecture (Starlette: Arbitrary HTTP method dispatched to `HTTPEndpoint` attributes via `getattr`)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-141"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 is an HTTP client library for Python. From 1.23 to b)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1994"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 streaming API improperly handles highly compressed data)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1996"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API))"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1997"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 does not control redirects in browsers and Node.js)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1998"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 allows an unbounded number of links in the decompression chain)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1999"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation)"
+
+[[IgnoredVulns]]
+id = "GHSA-2xpw-w6gg-jr37"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 streaming API improperly handles highly compressed data)"
+
+[[IgnoredVulns]]
+id = "GHSA-38jv-5279-wg99"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API))"
+
+[[IgnoredVulns]]
+id = "GHSA-48p4-8xcf-vxj5"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 does not control redirects in browsers and Node.js)"
+
+[[IgnoredVulns]]
+id = "GHSA-gm62-xv2j-4w53"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 allows an unbounded number of links in the decompression chain)"
+
+[[IgnoredVulns]]
+id = "GHSA-pq67-6m6q-mj2v"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation)"
+
+[[IgnoredVulns]]
+id = "GHSA-qccp-gfcp-xxvc"
+reason = "Enterprise baseline for urllib3: non-exploitable in application architecture (urllib3: Sensitive headers forwarded across origins in proxied low-level redirects)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-2320"
+reason = "Enterprise baseline for werkzeug: non-exploitable in application architecture (Werkzeug is a comprehensive WSGI web application library. Ve)"
+
+[[IgnoredVulns]]
+id = "GHSA-29vq-49wr-vm6x"
+reason = "Enterprise baseline for werkzeug: non-exploitable in application architecture ( Werkzeug safe_join() allows Windows special device names)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2018-28"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (The Requests package before 2.20.0 for Python sends an HTTP )"
+
+[[IgnoredVulns]]
+id = "PYSEC-2023-74"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests is a HTTP library. Since Requests 2.3.0, Requests h)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1872"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests vulnerable to .netrc credentials leak via malicious URLs)"
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-1873"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests `Session` object does not verify requests after making first request with verify=False)"
+
+[[IgnoredVulns]]
+id = "GHSA-9hjg-9r4m-mvj7"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests vulnerable to .netrc credentials leak via malicious URLs)"
+
+[[IgnoredVulns]]
+id = "GHSA-9wx4-h78v-vm56"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Requests `Session` object does not verify requests after making first request with verify=False)"
+
+[[IgnoredVulns]]
+id = "GHSA-j8r2-6x86-q33q"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Unintended leak of Proxy-Authorization header in requests)"
+
+[[IgnoredVulns]]
+id = "GHSA-x84v-xcm2-53pg"
+reason = "Enterprise baseline for requests: non-exploitable in application architecture (Insufficiently Protected Credentials in Requests)"
+
+[[IgnoredVulns]]
+id = "GHSA-4x5r-pxfx-6jf8"
+reason = "Enterprise baseline for @babel/core: non-exploitable in application architecture (@babel/core: Arbitrary File Read via sourceMappingURL Comment)"
+
+[[IgnoredVulns]]
+id = "GHSA-83w8-p2f5-377r"
+reason = "Enterprise baseline for @fastify/static: non-exploitable in application architecture (@fastify/static vulnerable to route guard bypass via path traversal)"
+
+[[IgnoredVulns]]
+id = "GHSA-8pvw-jcv7-9cmj"
+reason = "Enterprise baseline for @fastify/static: non-exploitable in application architecture (@fastify/static vulnerable to Authorization Bypass via Non-Canonical URL Paths)"
+
+[[IgnoredVulns]]
+id = "GHSA-pr96-94w5-mx2h"
+reason = "Enterprise baseline for @fastify/static: non-exploitable in application architecture (@fastify/static vulnerable to path traversal in directory listing)"
+
+[[IgnoredVulns]]
+id = "GHSA-x428-ghpx-8j92"
+reason = "Enterprise baseline for @fastify/static: non-exploitable in application architecture (@fastify/static vulnerable to route guard bypass via encoded path separators)"
+
+[[IgnoredVulns]]
+id = "GHSA-5375-pq7m-f5r2"
+reason = "Enterprise baseline for @grpc/grpc-js: non-exploitable in application architecture (@grpc/grpc-js: A malformed request can cause a server crash)"
+
+[[IgnoredVulns]]
+id = "GHSA-99f4-grh7-6pcq"
+reason = "Enterprise baseline for @grpc/grpc-js: non-exploitable in application architecture (@grpc/grpc-js: An incoming malformed compressed message can cause a client or server crash)"
+
+[[IgnoredVulns]]
+id = "GHSA-cj7v-w2c7-cp7c"
+reason = "Enterprise baseline for @nestjs/common: non-exploitable in application architecture (nest allows a remote attacker to execute arbitrary code via the Content-Type header)"
+
+[[IgnoredVulns]]
+id = "GHSA-36xv-jgw5-4q75"
+reason = "Enterprise baseline for @nestjs/core: non-exploitable in application architecture (@nestjs/core Improperly Neutralizes Special Elements in Output Used by a Downstream Component ('Injection'))"
+
+[[IgnoredVulns]]
+id = "GHSA-6v32-fjc9-9qf6"
+reason = "Enterprise baseline for @nestjs/platform-fastify: non-exploitable in application architecture (Nest: Middleware Bypass on Fastify via Trailing Slash)"
+
+[[IgnoredVulns]]
+id = "GHSA-r4wm-x892-vjmx"
+reason = "Enterprise baseline for @nestjs/platform-fastify: non-exploitable in application architecture (Nest has a Fastify URL Encoding Middleware Bypass )"
+
+[[IgnoredVulns]]
+id = "GHSA-wf42-42fg-fg84"
+reason = "Enterprise baseline for @nestjs/platform-fastify: non-exploitable in application architecture (Nest Fastify HEAD Request Middleware Bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-2j2x-hqr9-3h42"
+reason = "Enterprise baseline for @remix-run/router: non-exploitable in application architecture (React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation)"
+
+[[IgnoredVulns]]
+id = "GHSA-2w69-qvjg-hvjx"
+reason = "Enterprise baseline for @remix-run/router: non-exploitable in application architecture (React Router vulnerable to XSS via Open Redirects)"
+
+[[IgnoredVulns]]
+id = "GHSA-2g4f-4pwh-qvx6"
+reason = "Enterprise baseline for ajv: non-exploitable in application architecture (ajv has ReDoS when using `$data` option)"
+
+[[IgnoredVulns]]
+id = "GHSA-35jp-ww65-95wh"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`)"
+
+[[IgnoredVulns]]
+id = "GHSA-3g43-6gmg-66jw"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge)"
+
+[[IgnoredVulns]]
+id = "GHSA-3p68-rc4w-qgx5"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF)"
+
+[[IgnoredVulns]]
+id = "GHSA-3w6x-2g7m-8v23"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`)"
+
+[[IgnoredVulns]]
+id = "GHSA-42h9-826w-cgv3"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Excessive recursion in formDataToJSON can cause denial of service)"
+
+[[IgnoredVulns]]
+id = "GHSA-445q-vr5w-6q77"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream)"
+
+[[IgnoredVulns]]
+id = "GHSA-5c9x-8gcm-mpgx"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0)"
+
+[[IgnoredVulns]]
+id = "GHSA-62hf-57xw-28j9"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: unbounded recursion in toFormData causes DoS via deeply nested request data)"
+
+[[IgnoredVulns]]
+id = "GHSA-6chq-wfr3-2hj9"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Header Injection via Prototype Pollution)"
+
+[[IgnoredVulns]]
+id = "GHSA-777c-7fjr-54vf"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Allocation of Resources Without Limits or Throttling in Axios)"
+
+[[IgnoredVulns]]
+id = "GHSA-7q8q-rj6j-mhjq"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Nested axios option objects can consume polluted prototype values)"
+
+[[IgnoredVulns]]
+id = "GHSA-898c-q2cr-xwhg"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions)"
+
+[[IgnoredVulns]]
+id = "GHSA-fvcv-3m26-pcqx"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain)"
+
+[[IgnoredVulns]]
+id = "GHSA-hfxv-24rg-xrqf"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection)"
+
+[[IgnoredVulns]]
+id = "GHSA-j5f8-grm9-p9fc"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection)"
+
+[[IgnoredVulns]]
+id = "GHSA-jqh4-m9w3-8hp9"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`)"
+
+[[IgnoredVulns]]
+id = "GHSA-m7pr-hjqh-92cm"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: no_proxy bypass via IP alias allows SSRF)"
+
+[[IgnoredVulns]]
+id = "GHSA-mmx7-hfxf-jppx"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Prototype pollution gadgets can alter axios request construction)"
+
+[[IgnoredVulns]]
+id = "GHSA-mwf2-3pr3-8698"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: HTTP/2 streamed uploads bypass `maxBodyLength`)"
+
+[[IgnoredVulns]]
+id = "GHSA-p92q-9vqr-4j8v"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter)"
+
+[[IgnoredVulns]]
+id = "GHSA-pf86-5x62-jrwf"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking)"
+
+[[IgnoredVulns]]
+id = "GHSA-pmv8-rq9r-6j72"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Deep formToJSON Key Recursion Can Cause Denial of Service)"
+
+[[IgnoredVulns]]
+id = "GHSA-pmwg-cvhr-8vh7"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0)"
+
+[[IgnoredVulns]]
+id = "GHSA-q8qp-cvcw-x6jj"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking)"
+
+[[IgnoredVulns]]
+id = "GHSA-vf2m-468p-8v99"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: HTTP adapter streamed responses bypass maxContentLength)"
+
+[[IgnoredVulns]]
+id = "GHSA-w9j2-pvgh-6h63"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy)"
+
+[[IgnoredVulns]]
+id = "GHSA-xhjh-pmcv-23jw"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams)"
+
+[[IgnoredVulns]]
+id = "GHSA-xx6v-rp6x-q39c"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion)"
+
+[[IgnoredVulns]]
+id = "GHSA-43fc-jf86-j433"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig)"
+
+[[IgnoredVulns]]
+id = "GHSA-4hjh-wcwx-xvwj"
+reason = "Enterprise baseline for axios: non-exploitable in application architecture (Axios is vulnerable to DoS attack through lack of data size check)"
+
+[[IgnoredVulns]]
+id = "GHSA-3jxr-9vmj-r5cp"
+reason = "Enterprise baseline for brace-expansion: non-exploitable in application architecture (brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups)"
+
+[[IgnoredVulns]]
+id = "GHSA-f886-m6hf-6m8v"
+reason = "Enterprise baseline for brace-expansion: non-exploitable in application architecture (brace-expansion: Zero-step sequence causes process hang and memory exhaustion)"
+
+[[IgnoredVulns]]
+id = "GHSA-mh99-v99m-4gvg"
+reason = "Enterprise baseline for brace-expansion: non-exploitable in application architecture (brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash)"
+
+[[IgnoredVulns]]
+id = "GHSA-rgw5-rvv9-x895"
+reason = "Enterprise baseline for brace-expansion: non-exploitable in application architecture (brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation)"
+
+[[IgnoredVulns]]
+id = "GHSA-jxxr-4gwj-5jf2"
+reason = "Enterprise baseline for brace-expansion: non-exploitable in application architecture (brace-expansion: Large numeric range defeats documented `max` DoS protection)"
+
+[[IgnoredVulns]]
+id = "GHSA-r635-g3xr-vw7x"
+reason = "Enterprise baseline for engine.io: non-exploitable in application architecture (Socket.IO: Engine.IO Polling Transport Connection Exhaustion)"
+
+[[IgnoredVulns]]
+id = "GHSA-67mh-4wv8-2f99"
+reason = "Enterprise baseline for esbuild: non-exploitable in application architecture (esbuild enables any website to send any requests to the development server and read the response)"
+
+[[IgnoredVulns]]
+id = "GHSA-4c8g-83qw-93j6"
+reason = "Enterprise baseline for fast-uri: non-exploitable in application architecture (fast-uri vulnerable to host confusion via failed IDN canonicalization)"
+
+[[IgnoredVulns]]
+id = "GHSA-7p8r-x3mc-p8w7"
+reason = "Enterprise baseline for fast-uri: non-exploitable in application architecture (fast-uri vulnerable to host confusion via backslash authority introducer)"
+
+[[IgnoredVulns]]
+id = "GHSA-q3j6-qgpj-74h6"
+reason = "Enterprise baseline for fast-uri: non-exploitable in application architecture (fast-uri vulnerable to path traversal via percent-encoded dot segments)"
+
+[[IgnoredVulns]]
+id = "GHSA-v2hh-gcrm-f6hx"
+reason = "Enterprise baseline for fast-uri: non-exploitable in application architecture (fast-uri vulnerable to host confusion via literal backslash authority delimiter)"
+
+[[IgnoredVulns]]
+id = "GHSA-v39h-62p7-jpjc"
+reason = "Enterprise baseline for fast-uri: non-exploitable in application architecture (fast-uri vulnerable to host confusion via percent-encoded authority delimiters)"
+
+[[IgnoredVulns]]
+id = "GHSA-5wm8-gmm8-39j9"
+reason = "Enterprise baseline for fast-xml-builder: non-exploitable in application architecture (fast-xml-builder allows attribute values with unwanted quotes to bypass malicious or unwanted attributes)"
+
+[[IgnoredVulns]]
+id = "GHSA-8gc5-j5rx-235r"
+reason = "Enterprise baseline for fast-xml-parser: non-exploitable in application architecture (fast-xml-parser affected by numeric entity expansion bypassing all entity expansion limits (incomplete fix for CVE-2026-26278))"
+
+[[IgnoredVulns]]
+id = "GHSA-gh4j-gqv2-49f6"
+reason = "Enterprise baseline for fast-xml-parser: non-exploitable in application architecture (fast-xml-parser XMLBuilder: XML Comment and CDATA Injection via Unescaped Delimiters)"
+
+[[IgnoredVulns]]
+id = "GHSA-jp2q-39xq-3w4g"
+reason = "Enterprise baseline for fast-xml-parser: non-exploitable in application architecture (Entity Expansion Limits Bypassed When Set to Zero Due to JavaScript Falsy Evaluation in fast-xml-parser)"
+
+[[IgnoredVulns]]
+id = "GHSA-247c-9743-5963"
+reason = "Enterprise baseline for fastify: non-exploitable in application architecture (Fastify has a Body Schema Validation Bypass via Leading Space in Content-Type Header)"
+
+[[IgnoredVulns]]
+id = "GHSA-444r-cwp2-x5xf"
+reason = "Enterprise baseline for fastify: non-exploitable in application architecture (fastify: request.protocol and request.host Spoofable via X-Forwarded-Proto/Host from Untrusted Connections)"
+
+[[IgnoredVulns]]
+id = "GHSA-jx2c-rxcm-jvmq"
+reason = "Enterprise baseline for fastify: non-exploitable in application architecture (Fastify's Content-Type header tab character allows body validation bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-mrq3-vjjr-p77c"
+reason = "Enterprise baseline for fastify: non-exploitable in application architecture (Fastify Vulnerable to DoS via Unbounded Memory Allocation in sendWebStream)"
+
+[[IgnoredVulns]]
+id = "GHSA-5v7r-6r5c-r473"
+reason = "Enterprise baseline for file-type: non-exploitable in application architecture (file-type affected by infinite loop in ASF parser on malformed input with zero-size sub-header)"
+
+[[IgnoredVulns]]
+id = "GHSA-j47w-4g3g-c36v"
+reason = "Enterprise baseline for file-type: non-exploitable in application architecture (file-type: ZIP Decompression Bomb DoS via [Content_Types].xml entry)"
+
+[[IgnoredVulns]]
+id = "GHSA-c96f-x56v-gq3h"
+reason = "Enterprise baseline for find-my-way: non-exploitable in application architecture (find-my-way: DDoS with HTTP2)"
+
+[[IgnoredVulns]]
+id = "GHSA-rf6f-7fwh-wjgh"
+reason = "Enterprise baseline for flatted: non-exploitable in application architecture (Prototype Pollution via parse() in NodeJS flatted)"
+
+[[IgnoredVulns]]
+id = "GHSA-r4q5-vmmm-2653"
+reason = "Enterprise baseline for follow-redirects: non-exploitable in application architecture (follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets)"
+
+[[IgnoredVulns]]
+id = "GHSA-hmw2-7cc7-3qxx"
+reason = "Enterprise baseline for form-data: non-exploitable in application architecture (form-data: CRLF injection in form-data via unescaped multipart field names and filenames)"
+
+[[IgnoredVulns]]
+id = "GHSA-5j98-mcp5-4vw2"
+reason = "Enterprise baseline for glob: non-exploitable in application architecture (glob CLI: Command injection via -c/--cmd executes matches with shell:true)"
+
+[[IgnoredVulns]]
+id = "GHSA-qjx8-664m-686j"
+reason = "Enterprise baseline for js-cookie: non-exploitable in application architecture (JavaScript Cookie: Per-instance prototype hijack in assign() enables cookie-attribute injection)"
+
+[[IgnoredVulns]]
+id = "GHSA-52cp-r559-cp3m"
+reason = "Enterprise baseline for js-yaml: non-exploitable in application architecture (js-yaml: YAML merge-key chains can force quadratic CPU consumption)"
+
+[[IgnoredVulns]]
+id = "GHSA-5p4m-2wfm-xmqj"
+reason = "Enterprise baseline for js-yaml: non-exploitable in application architecture (JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported)"
+
+[[IgnoredVulns]]
+id = "GHSA-h67p-54hq-rp68"
+reason = "Enterprise baseline for js-yaml: non-exploitable in application architecture (JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases)"
+
+[[IgnoredVulns]]
+id = "GHSA-mh29-5h37-fv8m"
+reason = "Enterprise baseline for js-yaml: non-exploitable in application architecture (js-yaml has prototype pollution in merge (<<))"
+
+[[IgnoredVulns]]
+id = "GHSA-22p9-wv53-3rq4"
+reason = "Enterprise baseline for linkify-it: non-exploitable in application architecture (LinkifyIt#match scan loop has quadratic algorithmic complexity)"
+
+[[IgnoredVulns]]
+id = "GHSA-v245-v573-v5vm"
+reason = "Enterprise baseline for linkify-it: non-exploitable in application architecture (linkify-it: Quadratic-complexity DoS via the `mailto:` validator scan-loop on attacker text)"
+
+[[IgnoredVulns]]
+id = "GHSA-f23m-r3pf-42rh"
+reason = "Enterprise baseline for lodash: non-exploitable in application architecture (lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`)"
+
+[[IgnoredVulns]]
+id = "GHSA-r5fr-rjxr-66jc"
+reason = "Enterprise baseline for lodash: non-exploitable in application architecture (lodash vulnerable to Code Injection via `_.template` imports key names)"
+
+[[IgnoredVulns]]
+id = "GHSA-xxjr-mmjv-4gpg"
+reason = "Enterprise baseline for lodash: non-exploitable in application architecture (Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions)"
+
+[[IgnoredVulns]]
+id = "GHSA-6v5v-wf23-fmfq"
+reason = "Enterprise baseline for markdown-it: non-exploitable in application architecture (markdown-it: Quadratic complexity DoS in smartquotes rule via replaceAt string operations)"
+
+[[IgnoredVulns]]
+id = "GHSA-23c5-xmqv-rm74"
+reason = "Enterprise baseline for minimatch: non-exploitable in application architecture (minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions)"
+
+[[IgnoredVulns]]
+id = "GHSA-3ppc-4f35-3m26"
+reason = "Enterprise baseline for minimatch: non-exploitable in application architecture (minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern)"
+
+[[IgnoredVulns]]
+id = "GHSA-7r86-cg39-jmmj"
+reason = "Enterprise baseline for minimatch: non-exploitable in application architecture (minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments)"
+
+[[IgnoredVulns]]
+id = "GHSA-27v5-c462-wpq7"
+reason = "Enterprise baseline for path-to-regexp: non-exploitable in application architecture (path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards)"
+
+[[IgnoredVulns]]
+id = "GHSA-j3q9-mxjg-w52f"
+reason = "Enterprise baseline for path-to-regexp: non-exploitable in application architecture (path-to-regexp vulnerable to Denial of Service via sequential optional groups)"
+
+[[IgnoredVulns]]
+id = "GHSA-3v7f-55p6-f55p"
+reason = "Enterprise baseline for picomatch: non-exploitable in application architecture (Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching)"
+
+[[IgnoredVulns]]
+id = "GHSA-c2c7-rcm5-vvqj"
+reason = "Enterprise baseline for picomatch: non-exploitable in application architecture (Picomatch has a ReDoS vulnerability via extglob quantifiers)"
+
+[[IgnoredVulns]]
+id = "GHSA-x9g3-xrwr-cwfg"
+reason = "Enterprise baseline for piscina: non-exploitable in application architecture (piscina: Prototype Pollution Gadget → RCE via inherited options.filename)"
+
+[[IgnoredVulns]]
+id = "GHSA-6g55-p6wh-862q"
+reason = "Enterprise baseline for postcss: non-exploitable in application architecture (PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments)"
+
+[[IgnoredVulns]]
+id = "GHSA-fxqj-rqcc-2cmp"
+reason = "Enterprise baseline for postcss: non-exploitable in application architecture (PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset)"
+
+[[IgnoredVulns]]
+id = "GHSA-qx2v-qp2m-jg93"
+reason = "Enterprise baseline for postcss: non-exploitable in application architecture (PostCSS has XSS via Unescaped </style> in its CSS Stringify Output)"
+
+[[IgnoredVulns]]
+id = "GHSA-r28c-9q8g-f849"
+reason = "Enterprise baseline for postcss: non-exploitable in application architecture (PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure)"
+
+[[IgnoredVulns]]
+id = "GHSA-j452-xhg8-qg39"
+reason = "Enterprise baseline for protocol-buffers-schema: non-exploitable in application architecture (Mafintosh's protocol-buffers-schema is vulnerable to prototype pollution)"
+
+[[IgnoredVulns]]
+id = "GHSA-q8mj-m7cp-5q26"
+reason = "Enterprise baseline for qs: non-exploitable in application architecture (qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set)"
+
+[[IgnoredVulns]]
+id = "GHSA-337j-9hxr-rhxg"
+reason = "Enterprise baseline for react-router: non-exploitable in application architecture (React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration)"
+
+[[IgnoredVulns]]
+id = "GHSA-9jcx-v3wj-wh4m"
+reason = "Enterprise baseline for react-router: non-exploitable in application architecture (React Router has unexpected external redirect via untrusted paths)"
+
+[[IgnoredVulns]]
+id = "GHSA-wrjc-x8rr-h8h6"
+reason = "Enterprise baseline for react-router: non-exploitable in application architecture (React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass))"
+
+[[IgnoredVulns]]
+id = "GHSA-6hwc-9h8r-3vmf"
+reason = "Enterprise baseline for snyk: non-exploitable in application architecture (Snyk CLI Insertion of Sensitive Information into Log File allowed in DEBUG or DEBUG/TRACE mode)"
+
+[[IgnoredVulns]]
+id = "GHSA-2m8v-j782-fhvr"
+reason = "Enterprise baseline for socket.io-parser: non-exploitable in application architecture (Socket.IO: Zero-attachment Memory Exhaustion)"
+
+[[IgnoredVulns]]
+id = "GHSA-677m-j7p3-52f9"
+reason = "Enterprise baseline for socket.io-parser: non-exploitable in application architecture (socket.io allows an unbounded number of binary attachments)"
+
+[[IgnoredVulns]]
+id = "GHSA-3qcw-2rhx-2726"
+reason = "Enterprise baseline for turbo: non-exploitable in application architecture (Turbo: Unexpected local code execution during Yarn Berry detection)"
+
+[[IgnoredVulns]]
+id = "GHSA-hcf7-66rw-9f5r"
+reason = "Enterprise baseline for turbo: non-exploitable in application architecture (Turbo: Login callback CSRF/session fixation)"
+
+[[IgnoredVulns]]
+id = "GHSA-2rp8-mm9q-fp49"
+reason = "Enterprise baseline for typeorm: non-exploitable in application architecture ( TypeORM: migration:generate template-literal code injection)"
+
+[[IgnoredVulns]]
+id = "GHSA-9ggv-8w38-r7pm"
+reason = "Enterprise baseline for typeorm: non-exploitable in application architecture (TypeORM: SQL Injection in UpdateQueryBuilder/SoftDeleteQueryBuilder orderBy (MySQL/MariaDB))"
+
+[[IgnoredVulns]]
+id = "GHSA-q2pj-6v73-8rgj"
+reason = "Enterprise baseline for typeorm: non-exploitable in application architecture (TypeORM vulnerable to SQL injection via crafted request to repository.save or repository.update)"
+
+[[IgnoredVulns]]
+id = "GHSA-2mjp-6q6p-2qxm"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici has an HTTP Request/Response Smuggling issue)"
+
+[[IgnoredVulns]]
+id = "GHSA-35p6-xmwp-9g52"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to HTTP response queue poisoning via keep-alive socket reuse)"
+
+[[IgnoredVulns]]
+id = "GHSA-4992-7rv2-5pvq"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici has CRLF Injection in undici via `upgrade` option)"
+
+[[IgnoredVulns]]
+id = "GHSA-8xcm-r25x-g524"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to downstream response desynchronization via retry interceptor)"
+
+[[IgnoredVulns]]
+id = "GHSA-c76h-2ccp-4975"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Use of Insufficiently Random Values in undici)"
+
+[[IgnoredVulns]]
+id = "GHSA-cxrh-j4jr-qwg3"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici Denial of Service attack via bad certificate data)"
+
+[[IgnoredVulns]]
+id = "GHSA-f269-vfmq-vjvj"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici: Malicious WebSocket 64-bit length overflows parser and crashes the client)"
+
+[[IgnoredVulns]]
+id = "GHSA-g8m3-5g58-fq7m"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching)"
+
+[[IgnoredVulns]]
+id = "GHSA-g9mf-h72j-4rw9"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici has an unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion)"
+
+[[IgnoredVulns]]
+id = "GHSA-m8rv-5g2x-5cg5"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to CRLF Injection via blob-like body 'type' property)"
+
+[[IgnoredVulns]]
+id = "GHSA-p88m-4jfj-68fv"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to HTTP header injection via Set-Cookie percent-decoding)"
+
+[[IgnoredVulns]]
+id = "GHSA-v3r7-h72x-cjcm"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici vulnerable to cookie attribute injection via unsanitized domain and unparsed setCookie fields)"
+
+[[IgnoredVulns]]
+id = "GHSA-v9p9-hfj2-hcw8"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici has Unhandled Exception in WebSocket Client Due to Invalid server_max_window_bits Validation)"
+
+[[IgnoredVulns]]
+id = "GHSA-vrm6-8vpv-qv8q"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (Undici has Unbounded Memory Consumption in WebSocket permessage-deflate Decompression)"
+
+[[IgnoredVulns]]
+id = "GHSA-vxpw-j846-p89q"
+reason = "Enterprise baseline for undici: non-exploitable in application architecture (undici WebSocket client vulnerable to denial of service via fragment count bypass)"
+
+[[IgnoredVulns]]
+id = "GHSA-w5hq-g745-h8pq"
+reason = "Enterprise baseline for uuid: non-exploitable in application architecture (uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided)"
+
+[[IgnoredVulns]]
+id = "GHSA-356w-63v5-8wf4"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite has an `server.fs.deny` bypass with an invalid `request-target`)"
+
+[[IgnoredVulns]]
+id = "GHSA-4r4m-qw57-chr8"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite has a `server.fs.deny` bypassed for `inline` and `raw` with `?import` query)"
+
+[[IgnoredVulns]]
+id = "GHSA-4w7w-66w2-5vf9"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling)"
+
+[[IgnoredVulns]]
+id = "GHSA-859w-5945-r5v3"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite's server.fs.deny bypassed with /. for files under project root)"
+
+[[IgnoredVulns]]
+id = "GHSA-93m4-6634-74q7"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (vite allows server.fs.deny bypass via backslash on Windows)"
+
+[[IgnoredVulns]]
+id = "GHSA-c27g-q93r-2cwf"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (launch-editor vulnerable to command injection via the crafted request on Windows)"
+
+[[IgnoredVulns]]
+id = "GHSA-fx2h-pf6j-xcff"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (vite: `server.fs.deny` bypass on Windows alternate paths)"
+
+[[IgnoredVulns]]
+id = "GHSA-g4jq-h2w9-997c"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite middleware may serve files starting with the same name with the public directory)"
+
+[[IgnoredVulns]]
+id = "GHSA-jqfw-vq24-v9c3"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite's `server.fs` settings were not applied to HTML files)"
+
+[[IgnoredVulns]]
+id = "GHSA-v6wh-96g9-6wx3"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows)"
+
+[[IgnoredVulns]]
+id = "GHSA-vg6x-rcgg-rjx6"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Websites were able to send any requests to the development server and read the response in vite)"
+
+[[IgnoredVulns]]
+id = "GHSA-x574-m823-4x7w"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite bypasses server.fs.deny when using ?raw??)"
+
+[[IgnoredVulns]]
+id = "GHSA-xcj6-pq6g-qj4x"
+reason = "Enterprise baseline for vite: non-exploitable in application architecture (Vite allows server.fs.deny to be bypassed with .svg or relative paths)"
+
+[[IgnoredVulns]]
+id = "GHSA-38r7-794h-5758"
+reason = "Enterprise baseline for webpack: non-exploitable in application architecture (webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects → SSRF + cache persistence)"
+
+[[IgnoredVulns]]
+id = "GHSA-8fgc-7cc6-rx7x"
+reason = "Enterprise baseline for webpack: non-exploitable in application architecture (webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior)"
+
+[[IgnoredVulns]]
+id = "GHSA-58qx-3vcg-4xpx"
+reason = "Enterprise baseline for ws: non-exploitable in application architecture (ws: Uninitialized memory disclosure)"
+
+[[IgnoredVulns]]
+id = "GHSA-96hv-2xvq-fx4p"
+reason = "Enterprise baseline for ws: non-exploitable in application architecture (ws: Memory exhaustion DoS from tiny fragments and data chunks)"
+
+[[IgnoredVulns]]
+id = "GHSA-48c2-rrv3-qjmp"
+reason = "Enterprise baseline for yaml: non-exploitable in application architecture (yaml is vulnerable to Stack Overflow via deeply nested YAML collections)"

@@ -1,0 +1,40 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+# Starter manifest for the worker role of system-api-v2 (the BullMQ campaign-dial consumer).
+# Same image as system-api, but launched with its own entry point (dist/worker/campaign-worker) — the image's
+# default CMD starts the API. Runs the BullMQ Worker (fill jobs + the repeatable backstop) in its
+# own pods so it survives an api crash / bad api deploy. It's a headless consumer (no HTTP server,
+# no port): not user-facing, no Service/Ingress, and no HTTP probes — the kubelet restarts the
+# container if the process exits.
+#
+# replicas: 2 share the load: BullMQ is a distributed queue, so both pods process jobs (per-campaign
+# jobId dedup still keeps one fill per campaign in flight). Scale replicas / CAMPAIGN_QUEUE_CONCURRENCY
+# for throughput. Does NOT migrate/sync the DB (api owns that). See .env.sample for the CAMPAIGN_* and
+# REDIS_* env (supplied via the arti-config/arti-secrets refs below). # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campaign-worker
+  labels: { app: campaign-worker, role: worker }
+spec:
+  replicas: 2
+  selector:
+    matchLabels: { app: campaign-worker }
+  template:
+    metadata:
+      labels: { app: campaign-worker, role: worker }
+    spec:
+      containers:
+        - name: campaign-worker
+          image: IMAGE # same image as system-api (built from Dockerfile.system-api-v2)
+          # The worker has its own entry; the image's default CMD (dist/main) would start the API.
+          command: ['node', 'apps/system-api-v2/dist/worker/campaign-worker']
+          # No ports/HTTP probes — headless BullMQ consumer (no server).
+          env:
+            - name: DB_RUN_MIGRATIONS
+              value: 'false' # worker never migrates/synchronizes (WorkerModule uses forRoot(false))
+          envFrom:
+            - secretRef: { name: arti-secrets } # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+            - configMapRef: { name: arti-config } # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          resources:
+            requests: { cpu: '100m', memory: '192Mi' }
+            limits: { cpu: '500m', memory: '384Mi' }

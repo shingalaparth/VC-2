@@ -1,0 +1,9 @@
+{
+  "name": "Twilio Dispatch",
+  "trunk_ids": [],
+  "rule": {
+    "dispatchRuleDirect": {
+      "roomName": "call-twilio"
+    }
+  }
+}

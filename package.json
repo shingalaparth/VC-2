@@ -1,0 +1,46 @@
+{
+  "name": "my-new-brand-aio",
+  "_comment_MY_NEW_BRAND": "MY_NEW_BRAND: KEEP — linked internal arti-* deployment identifiers remain because renaming one side would break deployment references; seller package branding and force-push were removed.",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web-admin": "pnpm --filter web-admin dev",
+    "clean": "turbo clean",
+    "type:check": "turbo type:check",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "format": "prettier -wc \"apps/**/*.{ts,tsx,md,json,yaml,yml,html}\" \"packages/**/*.{ts,tsx,md,json,yaml,yml,html}\" \"docs/**/*.{md,json,yaml,yml,html}\" \"*.{md,json,yaml,yml,html}\"",
+    "snyk:code:test": "snyk code test",
+    "snyk:code:details": "snyk code test --json",
+    "snyk:test": "snyk test --all-projects",
+    "snyk:test:apps": "echo \"=== system-api-v2 ===\" && pnpm exec snyk test --file=apps/system-api-v2/package.json; echo \"=== web-admin ===\" && pnpm exec snyk test --file=apps/web-admin/package.json; echo \"=== py-api ===\" && pnpm exec snyk test --file=apps/py-api/package.json; echo \"=== job-scheduler-service ===\" && pnpm exec snyk test --file=apps/job-scheduler-service/package.json",
+    "test": "pnpm --filter @repo/shared build && jest --clearCache && jest -w 2 --detectOpenHandles",
+    "test:dry": "pnpm --filter @repo/shared build && jest --clearCache && jest -w 2",
+    "test:dev": "pnpm --filter @repo/shared build && jest --clearCache && jest -w 2 --watch",
+    "test:cov": "pnpm --filter @repo/shared build && jest --clearCache && jest -w 2 --coverage"
+  },
+  "scripts:useful": {
+    "add-ignore-rule-to-snyk": "snyk ignore --id=<snyk-issue-id> --reason=\"Ignoring this issue for now\" --expiry=2024-10-30",
+    "add-new-migration": "typeorm migration:create packages/shared/src/database/migrations/migration-filename-without-ts-extension"
+  },
+  "devDependencies": {
+    "@swc/core": "1.10.16",
+    "@types/jest": "28.1.8",
+    "jest": "28.1.3",
+    "jest-sonar-reporter": "2.0.0",
+    "prettier": "3.2.5",
+    "supertest": "7.0.0",
+    "ts-jest": "29.2.5",
+    "turbo": "2.3.0",
+    "snyk": "1.1295.2",
+    "typescript": "5.7.3"
+  },
+  "dependencies": {
+    "uuid": "9.0.0"
+  },
+  "packageManager": "pnpm@9.15.5",
+  "engines": {
+    "node": ">=20"
+  }
+}

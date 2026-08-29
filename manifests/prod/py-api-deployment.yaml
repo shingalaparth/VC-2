@@ -1,0 +1,46 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: py-api
+  labels:
+    io.kompose.service: py-api
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 0
+  selector:
+    matchLabels:
+      io.kompose.service: py-api
+  template:
+    metadata:
+      labels:
+        app: py-api
+        io.kompose.service: py-api
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    spec:
+      containers:
+        - name: py-api
+          # MY_NEW_BRAND: Seller registry removed; replace this fail-closed placeholder with your own registry.
+          image: REPLACE_WITH_YOUR_REGISTRY/py-api:latest
+          imagePullPolicy: Always
+          envFrom:
+            - secretRef:
+                name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          ports:
+            - containerPort: 5000
+          readinessProbe:
+            tcpSocket:
+              port: 5000
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            tcpSocket:
+              port: 5000
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3

@@ -1,0 +1,5 @@
+<!-- MY_NEW_BRAND: Neutral local placeholder logo/favicon; replace with professionally designed assets for your brand. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MY_NEW_BRAND">
+  <rect width="64" height="64" rx="14" fill="#14213d" />
+  <path d="M17 45V19h7l8 12 8-12h7v26h-7V30l-8 11-8-11v15z" fill="#fca311" />
+</svg>

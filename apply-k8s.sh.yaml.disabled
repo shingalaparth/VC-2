@@ -1,0 +1,4 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable Kubernetes deployment helper reference.
+# Original logic: authenticate to an owner-controlled cluster, select an environment, substitute the
+# owner registry in manifests, apply secrets/configuration, apply workloads, and wait for rollout status.
+# Supply your own cluster, namespace, registry, secret store, and approval controls when recreating it.

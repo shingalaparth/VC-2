@@ -1,0 +1,58 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: system-api-v2
+  labels:
+    app: system-api-v2
+    io.kompose.service: system-api-v2
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 0
+  selector:
+    matchLabels:
+      io.kompose.service: system-api-v2
+  template:
+    metadata:
+      labels:
+        app: system-api-v2
+        io.kompose.service: system-api-v2
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+        azure.workload.identity/use: 'true'
+    spec:
+      serviceAccountName: system-api-v2
+      containers:
+        - name: system-api-v2
+          # MY_NEW_BRAND: Seller registry removed; replace this fail-closed placeholder with your own registry.
+          image: REPLACE_WITH_YOUR_REGISTRY/system-api-v2:latest
+          imagePullPolicy: Always
+          envFrom:
+            - secretRef:
+                name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          ports:
+            - containerPort: 7022
+          readinessProbe:
+            httpGet:
+              path: /api/healthcheck
+              port: 7022
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /api/healthcheck
+              port: 7022
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              memory: '256Mi'
+              cpu: '250m'
+            limits:
+              memory: '512Mi'
+              cpu: '500m'

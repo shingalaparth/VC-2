@@ -1,0 +1,315 @@
+services:
+  # MY_NEW_BRAND: KEEP — arti-* container/network/volume names are linked internal deployment identifiers, not outbound connections.
+  redis-db:
+    image: redis:8.0-M03-alpine
+    restart: always
+    container_name: arti-redis-db # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    command: sh -c "redis-server --appendonly yes --requirepass $${REDIS_PASSWORD}"
+    environment:
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+    ports:
+      - ${REDIS_EXPOSE_PORT}:6379
+    volumes:
+      - .docker/database/redis-data:/data
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+
+  mongo-db:
+    image: mongo:8.0.4
+    restart: unless-stopped
+    container_name: arti-mongo-db # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    environment:
+      - MONGO_INITDB_DATABASE=${DB_NAME}
+      - MONGO_INITDB_ROOT_USERNAME=${DB_USERNAME:-}
+      - MONGO_INITDB_ROOT_PASSWORD=${DB_PASSWORD:-}
+    volumes:
+      - ./.docker/database/mongo-data:/data/db:rw
+      - ./.docker/config/mongo-entrypoint.sh:/usr/local/bin/mongo-entrypoint.sh:ro
+    ports:
+      - ${DB_EXPOSE_PORT}:27017
+    entrypoint: ['/bin/bash', '/usr/local/bin/mongo-entrypoint.sh']
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+
+  selenium:
+    image: selenium/standalone-chrome
+    container_name: selenium
+    shm_size: 2g
+    ports:
+      - '4444:4444'
+    environment:
+      - SE_NODE_SESSION_TIMEOUT=600
+    restart: always
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:4444/wd/hub/status']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+
+  web-admin:
+    build:
+      context: .
+      dockerfile: Dockerfile.web-admin
+      args:
+        - VITE_SYSTEM_API_BASE_URL=${SYSTEM_API_PUBLIC_BASE_URL}
+        - WEB_ADMIN_WEB_SERVER_PORT=${WEB_ADMIN_WEB_SERVER_PORT}
+    container_name: arti-web-admin # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    environment:
+      - PORT=${WEB_ADMIN_APP_PORT}
+      - VITE_SYSTEM_API_BASE_URL=${SYSTEM_API_PUBLIC_BASE_URL}
+      - WEB_ADMIN_WEB_SERVER_PORT=${WEB_ADMIN_WEB_SERVER_PORT}
+    ports:
+      - ${WEB_ADMIN_APP_PORT}:${WEB_ADMIN_WEB_SERVER_PORT}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      system-api-v2:
+        condition: service_started
+
+  system-api-v2:
+    build:
+      context: .
+      dockerfile: Dockerfile.system-api-v2
+      args:
+        - APP_PORT=${SYSTEM_API_APP_PORT}
+    # Built once and tagged here; the campaign-worker reuses this same image.
+    image: arti-system-api-v2:latest # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    container_name: arti-system-api-v2 # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    restart: on-failure:3
+    environment:
+      - NODE_ENV=${NODE_ENV}
+      # api: serves HTTP + pipecat callbacks + event-driven refill. Owns DB migrate/sync.
+      - DB_RUN_MIGRATIONS=true
+      - APP_PORT=${SYSTEM_API_APP_PORT}
+      - APP_HOSTNAME=${SYSTEM_API_APP_HOSTNAME}
+      - JWT_SECRET=${JWT_SECRET}
+      # MY_NEW_BRAND: One owner-defined bootstrap administrator replaces fixed seller accounts.
+      - BOOTSTRAP_ADMIN_EMAIL=${BOOTSTRAP_ADMIN_EMAIL}
+      - BOOTSTRAP_ADMIN_PASSWORD=${BOOTSTRAP_ADMIN_PASSWORD}
+      - DB_TYPE=${DB_TYPE}
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_NAME=${DB_NAME}
+      - DB_USERNAME=${DB_USERNAME}
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_SSL=${DB_SSL}
+      - DB_REPLICA_SET=${DB_REPLICA_SET}
+      - DB_RETRY_WRITES=${DB_RETRY_WRITES}
+      - DB_APP_NAME=${DB_APP_NAME}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB}
+      # MY_NEW_BRAND: One required runtime token protects all internal service calls.
+      - INTERNAL_ACCESS_TOKEN=${INTERNAL_ACCESS_TOKEN}
+      - LIVEKIT_URL=${LIVEKIT_URL}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+      - LIVEKIT_SIP_TRUNK=${SIP_TRUNK_ID}
+      - PIPECAT_BASE_URL=${PIPECAT_BASE_URL}
+      - AZURE_STORAGE_ACCOUNT=${AZURE_STORAGE_ACCOUNT}
+      - AZURE_RECORDINGS_CONTAINER=${AZURE_RECORDINGS_CONTAINER}
+      - AZURE_STORAGE_KEY=${AZURE_STORAGE_KEY}
+      - RECORDING_STORAGE_DRIVER=${RECORDING_STORAGE_DRIVER:-local}
+      - RECORDING_LOCAL_DIR=${RECORDING_LOCAL_DIR:-/recordings}
+      - RECORDING_LOCAL_DELETE_ENABLED=${RECORDING_LOCAL_DELETE_ENABLED:-false}
+    volumes:
+      - arti-aio-vol:/recordings:${RECORDING_LOCAL_VOLUME_MODE:-ro} # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    ports:
+      - ${SYSTEM_API_APP_PORT}:${SYSTEM_API_APP_PORT}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      mongo-db:
+        condition: service_started
+      redis-db:
+        condition: service_started
+
+  # Worker role: runs the BullMQ campaign consumer (fill jobs + the repeatable backstop) in its own
+  # process so it survives an api crash. Reuses the system-api-v2 image (built once above) and only
+  # swaps the entry (dist/worker/campaign-worker) — the image's default CMD starts the API. Headless
+  # consumer: no HTTP server, no port. Does not migrate.
+  campaign-worker:
+    image: arti-system-api-v2:latest # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    container_name: arti-campaign-worker # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    restart: on-failure:3
+    command: ['node', 'apps/system-api-v2/dist/worker/campaign-worker']
+    environment:
+      - NODE_ENV=${NODE_ENV}
+      - DB_RUN_MIGRATIONS=false
+      - DB_TYPE=${DB_TYPE}
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_NAME=${DB_NAME}
+      - DB_USERNAME=${DB_USERNAME}
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_SSL=${DB_SSL}
+      - DB_REPLICA_SET=${DB_REPLICA_SET}
+      - DB_RETRY_WRITES=${DB_RETRY_WRITES}
+      - DB_APP_NAME=${DB_APP_NAME}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB}
+      - INTERNAL_ACCESS_TOKEN=${INTERNAL_ACCESS_TOKEN}
+      - LIVEKIT_URL=${LIVEKIT_URL}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+      - LIVEKIT_SIP_TRUNK=${SIP_TRUNK_ID}
+      - PIPECAT_BASE_URL=${PIPECAT_BASE_URL}
+      - MAX_CALL_DURATION_SECS=${MAX_CALL_DURATION_SECS:-900}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      mongo-db:
+        condition: service_started
+      redis-db:
+        condition: service_started
+      system-api-v2:
+        condition: service_started
+
+  pipecat-workflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.pipecat-workflow
+    container_name: arti-pipecat-workflow # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    restart: on-failure:3
+    environment:
+      - LIVEKIT_URL=${LIVEKIT_URL}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+      - SIP_CALL_TO=${SIP_CALL_TO}
+      - SIP_NUMBER=${SIP_NUMBER}
+      - SIP_TRUNK_ID=${SIP_TRUNK_ID}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB}
+      - DEEPGRAM_API_KEY=${DEEPGRAM_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SYSTEM_API_BASE_URL=${SYSTEM_API_INTERNAL_BASE_URL}
+      # MY_NEW_BRAND: Former split token names were consolidated into required INTERNAL_ACCESS_TOKEN.
+      - INTERNAL_ACCESS_TOKEN=${INTERNAL_ACCESS_TOKEN}
+      - JOB_SCHEDULER_BASE_URL=${JOB_SCHEDULER_INTERNAL_BASE_URL}
+      # MY_NEW_BRAND: Former tenant integrations are disabled unless explicitly enabled and configured by the owner.
+      - E123_ENABLED=${E123_ENABLED:-false}
+      - E123_ADMIN_ENDPOINT=${E123_ADMIN_ENDPOINT:-}
+      - E123_USERNAME=${E123_USERNAME:-}
+      - E123_PASSWORD=${E123_PASSWORD:-}
+      - HEALTHSHERPA_ENABLED=${HEALTHSHERPA_ENABLED:-false}
+      - WAIT_TIME=${PIPECAT_WORKFLOW_WAIT_TIME}
+      - APP_PORT=${PIPECAT_WORKFLOW_APP_PORT}
+      - PHONE_NUMBERS=${PHONE_NUMBERS}
+      - ALLOW_ALL_INBOUND_SIP=${ALLOW_ALL_INBOUND_SIP}
+      # Optional: override voice pipeline (if not set, bot.py uses defaults)
+      - VAD_STOP_SECS=1.0
+      - VAD_MIN_VOLUME=0.50
+      - VAD_CONFIDENCE=0.70
+      - STT_ENDPOINTING_MS=350
+      # Nova STT safety
+      - UTTERANCE_END_MS=1200
+      # Flux end-of-turn tuning
+      - FLUX_EOT_TIMEOUT_MS=1000
+      - FLUX_EOT_THRESHOLD=0.65
+      # Noise / cough protection (empty-utterance watchdog)
+      - EMPTY_UTTERANCE_MS=900
+      - POST_TEXT_SILENCE_MS=900
+      - MAX_TURN_MS=8000
+      # Optional: debounce speech start 150–250ms (task.md)
+      - SPEECH_START_DEBOUNCE_MS=200
+      # Agent finishes TTS before listening; set true to allow mid-speech barge-in.
+      - ENABLE_BARGE_IN=false
+      # User idle: re-ask after 6s if no user speech.
+      - USER_IDLE_TIMEOUT_SECS=6
+      # Safety cap: after N idle re-asks with no user speech, hang up call to stop egress costs.
+      - MAX_IDLE_REASKS=3
+      # Hard timeout: end call even if webhook cleanup path is not triggered.
+      - MAX_CALL_DURATION_SECS=900
+      - INTERRUPT_REASK_SECS=0
+      - RECORDINGS_DIR=/recordings
+      - RECORDING_STORAGE_DRIVER=${RECORDING_STORAGE_DRIVER:-local}
+      - AZURE_STORAGE_ACCOUNT=${AZURE_STORAGE_ACCOUNT}
+      - AZURE_RECORDINGS_CONTAINER=${AZURE_RECORDINGS_CONTAINER}
+      - AZURE_STORAGE_KEY=${AZURE_STORAGE_KEY}
+    volumes:
+      - arti-aio-vol:/recordings # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    ports:
+      - ${PIPECAT_WORKFLOW_APP_PORT}:${PIPECAT_WORKFLOW_APP_PORT}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      redis-db:
+        condition: service_started
+
+  py-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.py-api
+    container_name: arti-py-api # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    restart: on-failure:3
+    environment:
+      - MAX_PLANS=${PY_API_MAX_PLANS}
+      - SESSION_TIMEOUT_SECONDS=${PY_API_SESSION_TIMEOUT_SECONDS}
+      - PROXIES=${PY_API_PROXIES}
+      - URL=${PY_API_URL}
+      - NODE_MANAGER_URL=${PY_API_NODE_MANAGER_URL}
+      - SELENIUM_GRID_URL=${PY_API_SELENIUM_GRID_URL}
+      - HEADLESS=${PY_API_HEADLESS_MODE}
+      - TEST_STATE=${PY_API_TEST_STATE}
+      - DEBUG=${PY_API_DEBUG}
+      - APP_PORT=${PY_API_APP_PORT}
+    ports:
+      - ${PY_API_EXPOSE_PORT}:${PY_API_APP_PORT}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      selenium:
+        condition: service_healthy
+
+  job-scheduler-service:
+    build:
+      context: .
+      dockerfile: Dockerfile.job-scheduler-service
+      args:
+        - APP_PORT=${JOB_SCHEDULER_APP_PORT}
+    container_name: arti-job-scheduler-service # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    restart: on-failure:3
+    environment:
+      - NODE_ENV=${NODE_ENV}
+      - APP_PORT=${JOB_SCHEDULER_APP_PORT}
+      - APP_HOSTNAME=${JOB_SCHEDULER_APP_HOSTNAME}
+      - DB_TYPE=${DB_TYPE}
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_NAME=${DB_NAME}
+      - DB_USERNAME=${DB_USERNAME}
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_SSL=${DB_SSL}
+      - DB_REPLICA_SET=${DB_REPLICA_SET}
+      - DB_RETRY_WRITES=${DB_RETRY_WRITES}
+      - DB_APP_NAME=${DB_APP_NAME}
+      - INTERNAL_ACCESS_TOKEN=${INTERNAL_ACCESS_TOKEN}
+      - SYSTEM_API_INTERNAL_BASE_URL=${SYSTEM_API_INTERNAL_BASE_URL}
+      # MY_NEW_BRAND: E123 is disabled unless the owner supplies an endpoint and credentials at runtime.
+      - E123_ENABLED=${E123_ENABLED:-false}
+      - E123_ADMIN_ENDPOINT=${E123_ADMIN_ENDPOINT:-}
+      - E123_USERNAME=${E123_USERNAME:-}
+      - E123_PASSWORD=${E123_PASSWORD:-}
+    ports:
+      - ${JOB_SCHEDULER_APP_PORT}:${JOB_SCHEDULER_APP_PORT}
+    networks:
+      - arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    depends_on:
+      mongo-db:
+        condition: service_started
+
+networks:
+  arti-aio-net: # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    external: true
+    name: arti-aio-net # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+
+volumes:
+  arti-aio-vol: # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    name: arti-aio-vol # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.

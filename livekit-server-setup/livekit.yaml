@@ -1,0 +1,3 @@
+# MY_NEW_BRAND: This former credential-bearing file is intentionally non-runnable.
+# LiveKit now receives LIVEKIT_CONFIG from docker-compose.yaml, composed from LIVEKIT_API_KEY,
+# LIVEKIT_API_SECRET, LIVEKIT_WEBHOOK_URL, and LIVEKIT_PUBLIC_IP at runtime.

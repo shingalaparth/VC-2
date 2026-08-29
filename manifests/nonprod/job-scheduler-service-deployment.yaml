@@ -1,0 +1,37 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: job-scheduler-service
+  labels:
+    app: job-scheduler-service
+    io.kompose.service: job-scheduler-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      io.kompose.service: job-scheduler-service
+  template:
+    metadata:
+      labels:
+        app: job-scheduler-service
+        io.kompose.service: job-scheduler-service
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    spec:
+      containers:
+        - name: job-scheduler-service
+          # MY_NEW_BRAND: Seller registry removed; replace this fail-closed placeholder with your own registry.
+          image: REPLACE_WITH_YOUR_REGISTRY/job-scheduler-service:latest
+          imagePullPolicy: Always
+          envFrom:
+            - secretRef:
+                name: arti-app-secrets # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          ports:
+            - containerPort: 7024
+          resources:
+            requests:
+              memory: '256Mi'
+              cpu: '250m'
+            limits:
+              memory: '512Mi'
+              cpu: '500m'

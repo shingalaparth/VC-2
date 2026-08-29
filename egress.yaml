@@ -1,0 +1,13 @@
+# Egress config for self-hosted recording (use with docker-compose in livekit.md).
+# API key/secret are set via env: LIVEKIT_API_KEY, LIVEKIT_API_SECRET.
+# Recordings: use file:///recordings/room-name.mkv in Egress API/CLI; files appear in ./recordings on the host.
+
+ws_url: ws://livekit:1124
+log_level: info
+health_port: 7981
+
+redis:
+  address: redis:6379
+  username: ''
+  password: ''
+  db: 0

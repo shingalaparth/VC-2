@@ -1,0 +1,2166 @@
+# Unique Medicine Names (Minimal)
+
+Source: `task.md`
+
+Rules applied: removed categories, numbers, routes/forms, strengths, and near-duplicate variants; kept minimal unique names only.
+
+Total unique names: **2158**
+
+- abacavir
+- abilify maintena
+- abilify mycite
+- abiraterone
+- acanya
+- accu-chek guide
+- accu-chek smartview
+- accutrend glucose
+- acioxiay
+- acne
+- actemra
+- acthar
+- acuvail
+- acyclovir
+- adainzoxia
+- adalimumab adaz
+- adalimumab-adaz
+- adapalene benzoyl
+- adapalene-benzoyl peroxide
+- adeinzde
+- advair diskus
+- advair hfa
+- advance intuition
+- advance micro-draw
+- advocate blood
+- advocate redi-code
+- advocate test
+- afluria afluria
+- afrezza
+- agamatrix amp
+- agamatrix jazz
+- agamatrix presto
+- agoneaze
+- airduo respiclick
+- airsupra
+- ajovy
+- ala-cort
+- alclometasone dipropionate
+- alendronate
+- alfuzosin
+- alkindi sprinkle
+- alogliptin benzoate
+- alogliptin-metformin
+- alogliptin-pioglitazone
+- alphanate alphanine
+- alprazolam
+- alprostadil
+- alunbrig
+- alyacen
+- amcinonide
+- amiloride
+- amiodarone
+- amjevita
+- amjevita-ped to
+- amlodipine atorvastatin
+- amlodipine besy
+- amlodipine besylate
+- amlodipine besylate-valsartan
+- amlodipine olmesartan
+- amoxapine
+- amoxicillin-pot clavulanate
+- amphet dextroamphet
+- amphetamine
+- amphetamine dextroamphetamine
+- amphetamine-dextroamphet
+- ampicillin
+- ampicillin sulbactam
+- amzeeq
+- analgesics-sedatives arthritis
+- analpram-hc hydrocortisone
+- angeliq
+- anodyne lpt
+- anoro ellipta
+- antihyperlipidemic
+- antileprotics vitamins
+- anucort hc
+- anucort-hc
+- apap-caff dihydrocodeine
+- apidra apidra
+- apraclonidine
+- aprepitant
+- apri
+- arexvy audenz
+- arikayce
+- aripiprazole
+- aristada
+- aristada initio
+- armodafinil
+- asmanex hfa
+- assure ii
+- assure meter
+- assure platinum
+- assure prism
+- assure pro
+- assure test
+- astringyn
+- atabex ob
+- atazanavir
+- atenolol
+- atenolol chlorthalidone
+- atenolol syrspend
+- atomoxetine
+- atorvaliq
+- atorvastatin
+- atovaquone
+- atovaquone proguanil
+- atropine
+- augmentin
+- aurovela fe
+- austedo
+- austedo patient
+- avanafil
+- aveed
+- aveidaoxia
+- avitene
+- azacitidine
+- azasite
+- azathioprine
+- azelastine
+- azelastine fluticasone
+- azesco
+- bacitra-neomycin-polymyxin-hc
+- bacitracin
+- bacitracin-polymyxin
+- baclofen
+- bak free
+- bcg
+- bd insulin
+- bd latitude
+- bd logic
+- benazepril
+- benazepril hydrochlorothiazide
+- benazepril-hydrochlorothiazide
+- benefix
+- benzamycin
+- benzhydrocodone acetaminophen
+- benznidazole
+- benzoyl perox-hydrocortisone
+- benzoyl peroxide
+- benzoyl peroxide-erythromycin
+- benzphetamine
+- benztropine
+- bepotastine besilate
+- besivance
+- betalido
+- betamethasone
+- betamethasone combo
+- betamethasone dipropionate
+- betamethasone sod
+- betamethasone valerate
+- betaxolol
+- betimol
+- betoptic-s
+- bevacizumab intravitreal
+- bevespi aerosphere
+- bexagliflozin
+- bexsero biothrax
+- bicillin c-r
+- bigfoot unity
+- bijuva
+- biktarvy
+- bimzelx
+- binosto
+- bio glo
+- biotel care
+- biphasic
+- bis subcit
+- bisoprolol
+- blisovi fe
+- blood zontivity
+- bluestar
+- blulink glucose
+- bonjesta
+- bortezomib
+- boruzu
+- bosentan
+- breathe ease
+- breo ellipta
+- breztri aerosphere
+- briellyn
+- brimonidine
+- brimonidine tartrate-timolol
+- brimonidine-dorzolamide
+- briviact
+- brixadi
+- bromfenac
+- bromocriptine
+- bruselix
+- bryhali
+- budesonide
+- budesonide formoterol
+- budesonide-formoterol
+- bulk
+- bumetanide
+- bupivilog
+- buprenorphine
+- buprenorphine hcl-naloxone
+- bupropion
+- butalbital acetaminophen
+- butalbital-acetamin caff
+- butalbital-acetaminophen
+- butalbital-apap caffeine
+- butalbital-apap-caff-cod
+- butalbital-apap-caffeine
+- butalbital-asa-caff-codeine
+- butalbital-aspirin-caffeine
+- butorphanol
+- byooviz intravitreal
+- c-nate dha
+- cabenuva
+- cabtreo
+- cadiramd
+- caffeine-sodium benzoate
+- calcipotriene
+- calcipotriene-betameth diprop
+- calcitriol
+- call express
+- calquence
+- cantharidin
+- capecitabine
+- caprelsa
+- capsaicin
+- capsinac
+- captopril
+- captopril-hydrochlorothiazide
+- carbamazepine
+- carbidopa levodopa
+- carbidopa-levodopa-entacapone
+- carbinoxamine
+- carboprost tromethamine
+- care
+- careone blood
+- caresens feliz
+- caresens glucose
+- caresens voice
+- caretouch monitor
+- caretouch test
+- carisoprodol
+- carteolol
+- carvedilol
+- cayston
+- cd uc
+- cefaclor
+- cefazolin prefilled
+- cefazolin reconstituted
+- cefixime
+- cefotaxime
+- cefotetan disodium
+- cefpodoxime proxetil
+- cefprozil
+- ceftazidime
+- ceftriaxone
+- cefuroxime
+- cefuroxime axetil
+- cephalexin
+- cequr simplicity
+- cervidil
+- cetacaine
+- chemstrip bg
+- chlohux
+- chlooxia
+- chlordiazepoxide
+- chlordiazepoxide clidinium
+- chlorhexidine gluconate
+- chloroquine
+- chlorpromazine
+- chlorzoxazone
+- cholestyramine
+- cholestyramine light
+- ciclopirox
+- ciclopirox olamine
+- ciclopirox treatment
+- ciloxan
+- cimduo
+- cimerli intravitreal
+- cimetidine
+- cimzia
+- cimzia-starter
+- cipro hc
+- ciprofloxacin
+- ciprofloxacin fluocinolone
+- ciprofloxacin-dexamethasone
+- citalopram hydrobromide
+- citranatal b-calm
+- citrate
+- citrate monohydrate
+- citrate-citric acid
+- cleans
+- clemastine
+- clever chek
+- clever choice
+- climara pro
+- clindacin etz
+- clindamycin
+- clindamycin phos-benzoyl
+- clindamycin-tretinoin
+- clinoin
+- clobazam
+- clobetasol propionate
+- clocortolone pivalate
+- clomipramine
+- clonazepam
+- clonidine
+- clopidogrel bisulfate
+- clorazepate dipotassium
+- clotrimazole
+- clotrimazole mouth
+- co-natal fa
+- cocaine
+- colchicine
+- cold bromphen-pseudoeph-dm
+- cold promethazine-dm
+- colesevelam
+- combivent respimat
+- complera
+- completenate
+- concentrate
+- concentrated
+- concept ob
+- contour blood
+- contour next
+- cool monitor
+- cordran
+- corifact
+- corticotropin hormones
+- cortifoam
+- cortisone
+- cortisporin-tc
+- cortrophin
+- cortrophin cortisol
+- cosentyx
+- cosentyx sensoready
+- cosentyx unoready
+- crexont
+- cromolyn
+- crys
+- ctexli
+- cutaquig cuvitru
+- cuvrior
+- cvs advanced
+- cyanocobalamin
+- cyclo
+- cyclobenzaprine
+- cyclophosphamide
+- cyclosporine
+- cyclosporine modified
+- cyltezo-cd uc
+- cyred eq
+- cytarabine
+- d-care blood
+- d-care glucometer
+- danazol
+- dantrolene
+- dapagliflozin propanediol
+- darunavir
+- dasatinib
+- dayvigo
+- dazaveidaoxia
+- dazomon
+- deferasirox
+- deferasirox granules
+- deferoxamine
+- deflazacort
+- delstrigo
+- demeclocycline
+- deoxia
+- deoxiademtar
+- deoxiatar
+- deoxiavar
+- depo-estradiol
+- depo-medrol
+- depo-subq provera
+- dermacinrx lidogel
+- dermacinrx phn
+- dermacinrx pretrate
+- dermacinrx therazole
+- descovy
+- desipramine
+- desloratadine
+- desogestrel ethinyl
+- desogestrel-ethinyl estradiol
+- desonide
+- desoximetasone
+- desvenlafaxine
+- dexabliss
+- dexameth sod
+- dexamethasone
+- dexamethasone ace
+- dexamethasone intensol
+- dexamethasone sod
+- dexlansoprazole
+- dexlido
+- dexlido-m
+- dexmethylphenidate
+- dextenza
+- dextroamphetamine
+- dextromethorphan hbr
+- diabetes
+- diacomit
+- diadimaxia
+- diaoxia
+- diasaxiatar
+- diasdimaxia
+- diasoxia
+- diathrive blood
+- diathrive glucose
+- diazepam
+- diclofenac
+- diclofenac epolamine
+- diclofenac misoprostol
+- diclofono
+- diclona
+- diclopr
+- diclostream
+- diclovix
+- dicopanol fusepaq
+- dicyclomine
+- diethylpropion
+- diflorasone diacetate
+- difluprednate
+- difmetioxrime
+- digoxin
+- dihydrate
+- dihydroergotamine
+- dilt-xr
+- diltiazem
+- diltiazem beads
+- diltiazem coated
+- dimentho
+- dimercaptopropane-sulfonate
+- dimoxia
+- diochloy
+- dipentum lialda
+- diphenhydramine
+- diphenoxylate atropine
+- disopyramide
+- disulfiram
+- diuril
+- divalproex
+- dmt suik
+- dofetilide
+- dolobid
+- doptelet
+- doryx mpc
+- dorzolamide
+- dorzolamide hcl-timolol
+- dose
+- dovato
+- doxepin
+- doxycycline
+- doxycycline hyclate
+- doxycycline monohydrate
+- doxylamine pyridoxine
+- draxacey
+- drixece
+- drizalma sprinkle
+- dronabinol
+- droperidol
+- dropsafe safety
+- drospiren-eth estrad-levomefol
+- drospirenone ethinyl
+- drospirenone-ethinyl estradiol
+- dsuvia
+- duaklir pressair
+- dual complex
+- dulera
+- duloxetine
+- duo-care test
+- dupixent
+- duramorph
+- dutasteride tamsulosin
+- dyanavel
+- dyclopro
+- dysport myobloc
+- dyural
+- dyural-lm
+- easy max
+- easy step
+- easy touch
+- easygel dental
+- easygluco
+- easygluco vitro
+- easymax blood
+- easymax ng
+- easymax test
+- easypro blood
+- easypro plus
+- ebglyss
+- ec-naproxen
+- ec-rx estradiol
+- ec-rx testosterone
+- eceoxia
+- econazole
+- ecoza
+- edarbi
+- edarbyclor
+- edetate disodium
+- edluar
+- efavirenz
+- efavirenz lamivudine-tenofovir
+- efavirenz-emtricitab-tenofo df
+- egaten
+- eha
+- electrolytes ascorbat
+- element autocode
+- element plus
+- element test
+- elepsia
+- eletriptan hydrobromide
+- elinest
+- eliquis
+- elite-ob
+- embecta insulin
+- embrace blood
+- embrace evo
+- embrace pro
+- embrace talk
+- embrace wave
+- emend
+- emgality
+- emtricitabine tenofovir
+- emverm
+- enalapril
+- enalapril hydrochlorothiazide
+- enbrace hr
+- enbrel
+- enbrel sureclick
+- endo avitene
+- engerix-b
+- enlite serter
+- enovarx-cyclobenzaprine
+- enovarx-diclofenac
+- enovarx-ibuprofen
+- enovarx-lidocaine
+- enovarx-naproxen
+- enskyce
+- entecavir
+- envarsus
+- enznonuty
+- eohilia
+- epidiolex
+- epifoam
+- epinastine
+- epinephrine professional
+- eprontia
+- epsolay
+- eq space
+- equetro
+- ergomar
+- erivedge
+- erleada
+- erlotinib
+- ermeza
+- ertaczo
+- ervebo fluad
+- ery
+- erythromycin
+- escitalopram oxalate
+- esomeprazole
+- est estrogens
+- est estrogens-methyltest
+- estradiol
+- estradiol norethindrone
+- estradiol valerate
+- eszopiclone
+- ethacrynic acid
+- ethambutol
+- ethosuximide
+- ethoxia
+- ethyl
+- ethynodiol diac-eth
+- etodolac
+- etonogestrel ethinyl
+- etonogestrel-ethinyl estradiol
+- etravirine
+- eulexin
+- everolimus
+- evolution autocode
+- evotaz
+- exemestane
+- exoderm
+- eylea intravitreal
+- eysuvis
+- ezallor sprinkle
+- ezetimibe simvastatin
+- famotidine
+- fanapt titration
+- fanatrex fusepaq
+- farnesyltransferase inhibitors
+- farxiga
+- fbl
+- febuxostat
+- feiba
+- felbamate
+- felodipine
+- femlyv
+- fenofibrate
+- fenofibric acid
+- fenoprofen
+- fenopron
+- fenovar
+- fentanyl
+- fentanyl citrate
+- fentanyl citrate-nacl
+- ferotrinsic
+- ferralet
+- ferriprox
+- ferrous
+- fesoterodine
+- fetzima
+- fibryga
+- fill
+- finacea
+- finacea foam
+- finasteride
+- fintepla
+- firmagon
+- flarex
+- flex lock
+- flexichamber adult
+- flexichamber child
+- flolipid
+- floxuridine
+- fluconazole
+- flumist
+- fluocinolone acetonide
+- fluocinonide
+- fluocinonide emulsified
+- fluor-i-strips
+- fluorescein
+- fluorescein benoxinate
+- fluorescein-benoxinate
+- fluoride
+- fluoride enamel
+- fluoride plus
+- fluoride ppm
+- fluoride sensitive
+- fluoridex renewal
+- fluorometholone
+- fluoxetine
+- fluoxia
+- fluphenazine
+- fluphenazine decanoate
+- flura-safe glostrips
+- flurandrenolide
+- flurazepam
+- flurbiprofen
+- fluticasone furoate-vilanterol
+- fluticasone propionate
+- fluticasone salmeterol
+- fluticasone-salmeterol
+- fluvastatin
+- fluvoxamine
+- fluzone gardasil
+- fluzone high-dose
+- focinvez
+- folivane-ob
+- follistim aq
+- fora blood
+- fora connect
+- fora gtel
+- fora premium
+- fora test
+- fora tn
+- foracare monitor
+- foracare premium
+- foracare test
+- fosamax plus
+- fosamprenavir
+- fosinopril
+- fosinopril sodium-hctz
+- fosrenol
+- fotivda
+- fraiche previ
+- freestyle freedom
+- freestyle insulinx
+- freestyle lite
+- freestyle precision
+- freestyle test
+- frotek
+- frovatriptan
+- fulvicin
+- fungimez
+- fungizyl ac
+- fungizyl al
+- furoscix
+- furosemide
+- gabapentin
+- galafold
+- galantamine hydrobromide
+- gammaked
+- gamunex-c
+- ganirelix
+- gatifloxacin
+- gavilyte-c
+- gavilyte-n with
+- gebauers pain
+- gebauers stretch
+- gefitinib
+- gel-flow
+- gel-flow nt
+- gel-one intra-articular
+- gelclair mouth
+- gelfilm
+- gelfoam dental
+- gelfoam sponge
+- gelfoam-jmi
+- gelfoam-jmi sponge
+- gelx mouth
+- gemfibrozil
+- gen
+- genotropin
+- gentamicin
+- genultimate test
+- genvisc intra-articular
+- genvoya
+- gialax
+- gilotrif
+- glatiramer
+- glipizide
+- glipizide metformin
+- gloperba
+- gluco perfect
+- glucocard blood
+- glucocard expression
+- glucocard glucose
+- glucocard sensor
+- glucocard shine
+- glucocard vital
+- glucocard x-meter
+- glucocard x-sensor
+- glucocom autolink
+- glucocom monitor
+- glucocom test
+- gluconavii blood
+- glucose meter
+- glucose test
+- glyburide
+- glyburide micronized
+- glyburide-metformin
+- glycine irrigation
+- glycine urologic
+- glycopyrrolate
+- glycopyrrolate pf
+- glycopyrrolate prefilled
+- glyrx-pf
+- gnp easy
+- gnp true
+- gnp truetrack
+- gocovri
+- gonal-f rff
+- granisetron
+- griseofulvin microsize
+- griseofulvin ultramicrosize
+- guanfacine
+- guardian sensor
+- hadlima
+- hadlima pushtouch
+- hailey fe
+- halcinonide
+- halobetasol propionate
+- haloperidol
+- haloperidol lactate
+- harvoni
+- haxchlodrex
+- haxdrax
+- helidac therapy
+- hemady
+- hemangeol
+- hematinic folic
+- hemostatics systemic
+- hepagam
+- hepmed
+- hepzato catheter
+- herceptin hylecta
+- hexiounyl
+- hiberix
+- hixdefrima
+- hizentra hyperhep
+- hm embrace
+- humalog mix
+- humalog tempo
+- humate-p
+- humatin
+- humatrope
+- humira-cd uc
+- humira-psoriasis uveit
+- humulin kwikpen
+- hw embrace
+- hyalgan intra-articular
+- hydralazine
+- hydro
+- hydrocaine hydrocortisone
+- hydrochlorothiazide
+- hydrocodone bitartrate
+- hydrocodone-ibuprofen
+- hydrocortisone
+- hydrocortisone butyrate
+- hydrocortisone complete
+- hydrocortisone lotion
+- hydrocortisone valerate
+- hydrocortisone-acetic acid
+- hydrocortisone-iodoquinol
+- hydromet
+- hydromorphone
+- hydromorphone hcl-nacl
+- hydromorphone pf
+- hydroxate
+- hydroxocobalamin
+- hydroxychloroquine
+- hydroxym
+- hydroxyzine
+- hydroxyzine pamoate
+- hyftor
+- hylenex
+- hymovis intra-articular
+- hyoscyamine
+- hyosyne
+- hyperrab
+- hyperrho
+- hyrimoz-crohns uc
+- hyrimoz-ped crohn
+- hyrimoz-plaq psor
+- hyrimoz-plaque psoriasis
+- ibandronate
+- ibupak
+- ibuprofen
+- ibuprofen famotidine
+- icatibant
+- iclusig
+- icosapent ethyl
+- idyyxiatar
+- iglucose monitoring
+- ihealth blood
+- ihealth gluco
+- iheezo
+- ilet contact
+- ilet insulin
+- ilet starter
+- ilevro
+- ilumya
+- iluvien intravitreal
+- imatinib
+- imbruvica
+- imioxia
+- imipramine
+- imipramine pamoate
+- imiquimod
+- imiquimod pump
+- immunomodulators anti-infective
+- imovax rabies
+- impavido
+- impoyz
+- inatal gt
+- inbrija
+- incruse ellipta
+- indapamide
+- inderal xl
+- indomethacin
+- indomethacin suppository
+- infed
+- infinity blood
+- infinity voice
+- inflatherm ketorocaine-l
+- inflectra
+- infliximab
+- infumorph infumorph
+- infusion set
+- ingrezza
+- inlyta
+- innopran xl
+- inova
+- inova acne
+- inpen
+- inpen fiasp
+- inpen humalog
+- inqovi
+- instat
+- insul-tote insul-tote
+- insulin aspart
+- insulin degludec
+- insulin glargine
+- insulin lispro
+- intelence
+- interceed
+- intra-articular
+- invega hafyera
+- invega sustenna
+- invega trinza
+- inveltys
+- invokamet
+- invokana
+- inzdeaxiatar
+- inzdeaxiavar
+- inzdeoxia
+- iodoquimez-hc
+- iodoquinol hydrocortisone-aloe
+- iodoquinol-hc-aloe polysacch
+- iopidine
+- ipol
+- ipratropium-albuterol stiolto
+- irbesartan
+- irbesartan hydrochlorothiazide
+- iron folate-f
+- isentress
+- isentress hd
+- isibloom
+- isoniazid
+- isosorb dinitrate
+- isosorbide dinitrate
+- isosorbide mononitrate
+- isotretinoin
+- isradipine
+- ithoxia
+- itraconazole
+- ivermectin
+- ixchiq ixiaro
+- iyuzeh
+- jakafi
+- janumet janumet
+- januvia
+- jardiance
+- jatenzo
+- jaypirca
+- jelmyto
+- jenliva prenatal
+- jornay pm
+- jublia
+- juleber
+- juluca
+- junel fe
+- jylamvo
+- k-prime
+- kaletra
+- kalliga
+- katerzia
+- kedrab
+- ketoconazole
+- ketoprofen
+- ketorolac tromethamine
+- ketorolac-ropiv-ketamine
+- kevzara
+- kineret
+- kit-green
+- klarity-a
+- klarity-c
+- klarity-l
+- klor-con ef
+- koate
+- koate-dvi kogenate
+- koselugo
+- kosher prenatal
+- krintafel
+- kroger healthpro
+- kyzatrex
+- l-methyl-mc
+- l-methylfolate
+- l-methylfolate algae
+- l-methylfolate forte
+- labetalol
+- lacosamide
+- lactovive
+- lactulose
+- lactulose encephalopathy
+- lamivudine
+- lamivudine-zidovudine
+- lamotrigine
+- lamotrigine starter
+- lansoprazole
+- lantus solostar
+- lapatinib ditosylate
+- larin fe
+- lastacaft
+- latanoprost
+- latanoprost-timolol
+- laxatives miscellaneous
+- lazcluze
+- ldo plus
+- leena
+- letrozole
+- leucovorin
+- leukeran
+- leuprolide
+- leuprolide acetate-bupivacaine
+- levamlodipine
+- levatio
+- levetiracetam
+- levobunolol
+- levocarnitine
+- levocarnitine sf
+- levocetirizine dihydrochloride
+- levofloxacin
+- levonorg eth
+- levonorg-eth estrad
+- levonorgest eth
+- levonorgest-eth est
+- levonorgest-eth estrad
+- levonorgest-eth estradiol-iron
+- levonorgestrel ethinyl
+- levonorgestrel-ethinyl estrad
+- levorphanol
+- levothyroxine
+- licart
+- lido-racepinephrine-tetracaine
+- lidocaine
+- lidocaine hcl-bupivacaine
+- lidocaine hydrocortisone
+- lidocaine prilocaine
+- lidocaine urethral
+- lidocaine viscous
+- lidocaine-hydrocortisone ace
+- lidocaine-prilocaine
+- lidocidex
+- lidolog
+- lidopin
+- lidopure lido-racepinephrine-tetracaine
+- lidorex
+- lidorx
+- lidostream
+- lidotral
+- lidotral hydrocortisone
+- lidotral roll-on
+- lidotral-menthol
+- lidotran
+- lidovix
+- lidtopic
+- likmez
+- lincomycin
+- linezolid
+- liothyronine
+- lipo-b
+- liquical plus
+- lisdexamfetamine dimesylate
+- lisinopril
+- lisinopril hydrochlorothiazide
+- lithium
+- lithium carbonate
+- livdelzi
+- lixofen
+- lm plus
+- lmr plus
+- lo loestrin
+- lokelma
+- lomaira
+- lonsurf
+- loperamide
+- lorazepam
+- lorbrena
+- loreev
+- lormate
+- losartan
+- losartan potassium-hctz
+- lotemax sm
+- loteprednol etabonate
+- lotrexone
+- lounzdomdioxatar
+- lovastatin
+- low-ogestrel
+- loxapine
+- luliconazole
+- lumakras
+- lumigan
+- lupkynis
+- lurasidone
+- lyumjev tempo
+- lyvispah
+- m-natal plus
+- macrolide immunosuppressants
+- magellan insulin
+- malathion
+- maraviroc
+- marbeta-l
+- marlissa
+- marplan
+- matulane
+- mavyret
+- maxidex
+- me naphos
+- meclizine
+- meclofenamate
+- medicated post
+- medrol
+- medroloan ii
+- medroloan suik
+- medroxyprogesterone
+- mefenamic acid
+- mefloquine
+- megestrol
+- meijer trueresult
+- meijer truetest
+- meijer truetrack
+- mekinist
+- mektovi
+- meloxicam
+- memantine donepezil
+- menest
+- menquadfi menveo
+- meperidine
+- meprobamate
+- mercaptopurine
+- mesalamine cleanser
+- mesalamine mesalamine
+- metaxalone
+- metdray
+- metered doses
+- methadone
+- methamphetamine
+- methenamine hippurate
+- methenamine mandelate
+- methitest
+- methocarbamol
+- methotrexate
+- methoxsalen rapid
+- methscopolamine bromide
+- methylcobalamin
+- methyldopa
+- methylergonovine
+- methylfol
+- methylphenidate
+- methylprednisolone ace-lido
+- methylprednisolone-bupivacaine
+- methyltestosterone
+- metolazone
+- metoprolol
+- metoprolol-hydrochlorothiazide
+- metrogel
+- metronidazole
+- miconazole
+- miconazole zinc
+- microdot blood
+- microdot test
+- micuraderm
+- midazolam
+- midazolam syrspend
+- miebo
+- migergot
+- miglitol
+- miglustat
+- mineral oil
+- minilink real-time
+- minocycline
+- minoxidil
+- mirtazapine
+- mitigo
+- mitosol
+- mlk
+- mm blood
+- mm blulink
+- mm easy
+- modafinil
+- moexipril
+- mometasone furoate
+- monoject insulin
+- monovisc intra-articular
+- monsels ferric
+- morphine
+- morphine beads
+- morphine sulfate-nacl
+- motofen
+- motpoly
+- movantik
+- moxifloxacin
+- moxifloxacin hcl-bss
+- moxifloxacin-bromfenac
+- mresvia
+- mulpleta
+- multi specialty
+- multi vitamin
+- multivitamin fluoride
+- mvasi
+- mycophenolate
+- mycophenolic acid
+- mycozyl al
+- mycozyl hc
+- myglucohealth blood
+- myglucohealth test
+- myhibbin
+- myrbetriq
+- na sulfate-k
+- nabi-hb rhogam
+- nabumetone
+- nadolol
+- nafcillin
+- naftifine
+- nalbuphine
+- nalmefene
+- nalocet
+- naloxone
+- naltrex
+- naltrexone
+- napro
+- naprotin naproxen-esomeprazole
+- naproxen
+- naproxen esomeprazole
+- naratriptan
+- natal pnv
+- natesto
+- nayzilam
+- nebivolol
+- needles syringes
+- neevo dha
+- nendrux
+- neomycin
+- neomycin-bacitracin zn-polymyx
+- neomycin-polymyxin-dexameth
+- neomycin-polymyxin-gramicidin
+- neomycin-polymyxin-hc
+- neonatal complete
+- neotuss plus
+- nerlynx
+- nerves muscles
+- nestabs
+- nestabs dha
+- nestabs one
+- neulasta neupogen
+- neulasta onpro
+- neupro
+- neutek test
+- nevanac
+- nevirapine
+- next or
+- nextstellis
+- ngenla
+- nicardipine
+- nifedipine
+- nifedipine osmotic
+- nilutamide
+- nimodipine
+- ninlaro
+- nisoldipine
+- nitazoxanide
+- nitisinone
+- nitro-time
+- nitrofurantoin
+- nitrofurantoin macrocrystal
+- nitrofurantoin monohyd
+- nitroglycerin
+- niva thyroid
+- nivestym nyvepria
+- nizatidine
+- nohist-dm
+- non-steroidal mineralocorticoid
+- norditropin flexpro
+- norelgestromin-eth estradiol
+- norethin ace
+- norethin ace-eth
+- norethin-eth estradiol-fe
+- norethindrone
+- norethindrone acet-ethinyl
+- norethindrone eth
+- norethindrone-eth estradiol
+- norgesic forte
+- norgestim eth
+- norgestim-eth estrad
+- norgestimate eth
+- norgestimate-eth estradiol
+- noritate
+- norliqva
+- nortriptyline
+- norvir packet
+- nova max
+- novavax
+- novolin flexpen
+- novolin relion
+- novolog flexpen
+- novolog mix
+- novopen echo
+- noxafil
+- nplate
+- nsaids
+- nubeqa
+- nucort
+- nucynta
+- nudermrxpak nudermrxpak
+- nujo
+- nuju
+- nuplazid
+- nutraseb
+- nutrition complete
+- nutropin aq
+- nuwiq
+- nymalize
+- nynutey
+- nystatin
+- nystatin mouth
+- nystatin-triamcinolone
+- ob complete
+- odefsey
+- odomzo
+- ofloxacin
+- ojemda
+- ojjaara
+- olanzapine
+- olanzapine fluoxetine
+- olmesartan amlodipine-hctz
+- olmesartan medoxomil
+- olmesartan medoxomil-hctz
+- olopatadine
+- omeclamox-pak
+- omeprazole
+- omeprazole syrspend
+- omeprazole-sodium
+- omnaris
+- omnipod intro
+- omnipod plus
+- omnipod pods
+- omnitrope serostim
+- once-daily
+- ondansetron
+- one following
+- one vite
+- onetouch ultra
+- onetouch verio
+- onexton
+- ongentys
+- onglyza
+- onureg
+- onycho-med
+- onyda
+- onzdeaxiademtar
+- onzdeaxiademvar
+- onzdeaxiatar
+- onzdeaxiavar
+- onzdeaxiazar
+- onzdeoxia
+- onzetra xsail
+- opium
+- opsumit
+- opvee
+- opzelura
+- oravig
+- orencia
+- orenitram
+- orgovyx
+- oriahnn
+- orilissa
+- orladeyo
+- orphenadrine aspirin-caffeine
+- orphenadrine citrate
+- orthovisc intra-articular
+- oscimin
+- oseltamivir
+- osm
+- osmolex
+- ovace plus
+- oxacillin
+- oxaprozin
+- oxazepam
+- oxazolidinones antibiotics
+- oxcarbazepine
+- oxiaice
+- oxiatar
+- oxiavar
+- oxiavarry
+- oxiavary
+- oxiazar
+- oxiconazole
+- oxistat
+- oxybate
+- oxybutynin
+- oxycodone
+- oxycodone acetaminophen
+- oxycodone concentrate
+- oxycontin
+- oxymorphone
+- oxytocin
+- oxytrol
+- p-care
+- pah
+- paingo kft
+- paliperidone
+- pantoprazole
+- paricalcitol
+- paroxetine
+- paxotin
+- pazopanib
+- pb-hyoscy atropine-scopolamine
+- pearl
+- peg bicarb
+- peg electrolytes
+- peg-kcl-nacl nasulf-na
+- peg-prep
+- pemazyre
+- pen
+- penicillamine
+- penicillin
+- pentamidine isethionate
+- pentazocine-naloxone
+- pentetate trisodium
+- pentetate zinc
+- pentosan polysulfate
+- perianal
+- perindopril erbumine
+- perjeta
+- permethrin
+- perphenazine
+- perseris
+- pertzye
+- pfizer vac-tris
+- pharmacist choice
+- phedrax
+- phendimetrazine
+- phenelzine
+- phenobarbital
+- phenobarbital-belladonna alk
+- phenoxybenzamine
+- phentermine
+- phentolamine
+- phenylephrine
+- phenytoin
+- pheodoyo
+- pheoxia
+- phesgo
+- pheyo
+- phos binder
+- physicians ez
+- pifeltro
+- pilocarpine
+- pindolol
+- pioglitazone glimepiride
+- pioglitazone hcl-metformin
+- pioglitazone metformin
+- pip blood
+- piroxicam
+- pitavastatin
+- plegridy
+- plegridy starter
+- plenity welcome
+- plenvu
+- plexion cleansing
+- pnv prenatal
+- pnv tabs
+- pnv-dha
+- pnv-dha docusate
+- pnv-omega
+- pnv-select
+- pocketchem ez
+- pod-care
+- podiatrole
+- podofilox
+- pogo automatic
+- pokonza
+- poly-iron forte
+- poly-vi-flor
+- polyethylene glycol
+- polymyxin
+- polymyxin b-trimethoprim
+- polysaccharide iron
+- polystyrene sulf
+- ponvory
+- ponvory starter
+- porcine
+- pot sod
+- povidone-iodine
+- pradaxa packet
+- pramipexole dihydrochloride
+- pramosone
+- pravastatin
+- praziquantel
+- prazosin
+- precision xtra
+- pred mild
+- prednisol ace-moxiflox-bromfen
+- prednisolon-gatiflox-bromfenac
+- prednisolon-moxiflox-bromfenac
+- prednisolon-moxiflox-ketorolac
+- prednisolon-moxiflox-nepafenac
+- prednisolone
+- prednisolone acet-moxifloxacin
+- prednisolone acetate-nepafenac
+- prednisolone-bromfenac
+- prednisolone-gatifloxacin
+- prednisolone-moxifloxacin
+- prednisone
+- prednisone intensol
+- pregabalin
+- pregen dha
+- pregenna
+- premarin
+- premium lidocaine
+- premium scar
+- premphase
+- prempro
+- prena true
+- prenaissance
+- prenaissance plus
+- prenatal
+- prenatal plus
+- prenatal-u
+- prenate am
+- prenate dha
+- prenate elite
+- prenate enhance
+- prenate mini
+- prenate pixie
+- prenate restore
+- prenatol-m
+- prepidil
+- prepiv supply
+- pressure
+- prestalia
+- pretomanid
+- prevident enamel
+- previdolrx analgesic
+- previdolrx plus
+- prevymis
+- prezcobix
+- priftin
+- prilosec
+- prilovix
+- prilovix plus
+- primacare
+- primaquine
+- primidone
+- priorix proquad
+- pro comfort
+- pro-c-dure
+- procainamide
+- prochamber vhc
+- prochlorperazine
+- prochlorperazine edisylate
+- procort
+- procysbi
+- prodigy autocode
+- prodigy no
+- prodigy pocket
+- prodigy voice
+- profilnine recombinate
+- profinac
+- progesterone
+- progesterone micronized
+- prograf
+- promacta
+- promella prebiotic
+- promethazine
+- promethazine vc
+- promethazine-codeine
+- promethazine-phenylephrine
+- promiseb
+- propafenone
+- proparacaine
+- proparacaine-fluorescein
+- propel
+- propel contour
+- propel mini
+- propranolol
+- propylthiouracil
+- protriptyline
+- provida ob
+- proxivol
+- prucalopride
+- ps uv
+- pseudoeph-bromphen-dm
+- pseudoephedrine
+- pts panels
+- pulmicort flexhaler
+- purevit dualfe
+- pyrazinamide
+- pyridostigmine bromide
+- pyrimethamine
+- pyrimethamine-leucovorin
+- pyrogallic acid
+- pyrukynd taper
+- qbrelis
+- qinlock
+- qnasl
+- qnasl childrens
+- qsymia
+- qtern
+- quazepam
+- quetiapine
+- quick touch
+- quicktek
+- quicktek meter
+- quicktek test
+- quihoxaxia
+- quihoxvar
+- quillichew
+- quillivant
+- quinapril hydrochlorothiazide
+- quinidine
+- quinidine gluconate
+- quinine
+- quintet ac
+- quintet blood
+- qulipta
+- qutenza
+- quviviq
+- rabavert recombivax
+- rabeprazole sprinkle
+- racepinephrine
+- radiaura
+- radicava ors
+- radiogardase
+- ramelteon
+- ramipril
+- ranolazine
+- rayaldee
+- rayasal
+- rayos
+- rebif
+- rebif rebidose
+- rebif titration
+- receptor inhibitors
+- reclipsen
+- recorlev
+- recothrom
+- recura
+- refill
+- refuah plus
+- relafen ds
+- relion all-in-one
+- relion blood
+- relion confirm
+- relion glucose
+- relion micro
+- relion premier
+- relion prime
+- relion true
+- relion ultima
+- relistor
+- relnate dha
+- removing vitamins
+- renacidin irrigation
+- renflexis
+- repatha pushtronex
+- repatha sureclick
+- reservoir glucopro
+- resorcinol-sulfur
+- restora rx
+- retevmo
+- retisert intravitreal
+- rexall blood
+- rextovy
+- rexulti
+- reyataz packet
+- rhofade
+- rhophylac
+- riastap
+- ribavirin
+- rifabutin
+- rifampin
+- rifampin syrspend
+- rightest blood
+- rightest glucose
+- rinvoq
+- rinvoq lq
+- risedronate
+- risperidone
+- risperidone microspheres
+- ritonavir
+- rituxan hycela
+- rivaroxaban
+- rivastigmine
+- rizatriptan benzoate
+- roaoxia
+- rolvedon stimufend
+- ropidex
+- ropinirole
+- rosuvastatin
+- rotarix
+- rotateq
+- rozlytrek
+- rubraca
+- rufinamide
+- ruxience
+- ryclora
+- rydapt
+- rykindo
+- rytary
+- salicate
+- salicylate
+- salicylic acid
+- salicylic acid-cleanser
+- salimez
+- salimez forte
+- salmon
+- salsalate
+- salvax duo
+- sanadermrx skin
+- sandimmune
+- santyl
+- saroxia
+- savaysa
+- saxagliptin tradjenta
+- scemblix
+- scopolamine
+- se-natal
+- se-tan plus
+- segluromet
+- selarsdi
+- select-ob
+- select-ob dha
+- selegiline
+- selenium sulfide
+- senna
+- sernivo
+- sertraline
+- sevelamer
+- sevelamer carbonate
+- sevenfact
+- seysara
+- sf dental
+- sf plus
+- shingrix spikevax
+- siklos
+- sildenafil citrate
+- siliq
+- silodosin
+- silver sulfadiazine
+- simbrinza
+- simponi
+- simponi aria
+- simvastatin
+- sinuva
+- sirolimus
+- sirturo
+- sitagliptin
+- sitagliptin metformin
+- sitavig
+- skyrizi
+- skyrizi pen
+- slim basal-iq
+- slim control
+- slynd
+- smart sense
+- smartest blood
+- smartest eject
+- smartest persona
+- smartest pronto
+- smartest protege
+- soaanz
+- sod citrate-citric
+- sod fluoride
+- sod fluoride-potassium
+- solia
+- solifenacin
+- soltamox
+- solus blood
+- solus test
+- soothee
+- sorafenib tosylate
+- sorbitol irrigation
+- sorbitol-mannitol irrigation
+- sotalol
+- sotyktu
+- sotylize
+- sovaldi
+- spevigo stelara
+- spinosad
+- spiriva handihaler
+- spiriva respimat
+- spironolactone
+- spritam
+- sprix
+- sss
+- sss foam
+- st any
+- st both
+- stamaril
+- starter kit-orange
+- steglatro
+- steglujan
+- steqeyma
+- sterile
+- stivarga
+- streptomycin
+- stribild
+- subvenite starter
+- succinylcholine
+- succinylcholine prefilled
+- sucraid viokace
+- suflave
+- sulconazole
+- sulfacetamide
+- sulfacetamide sod-sulfur
+- sulfacetamide sodium-sulfur
+- sulfacetamide wash
+- sulfacetamide-prednisolone
+- sulfacetamide-sulfur urea
+- sulfamethoxazole-trimethoprim
+- sulfamez wash
+- sulfurated lime
+- sulindac
+- sumadan
+- sumansetron
+- sumatriptan
+- sumatriptan naproxen
+- sumatriptan refill
+- sumaxin
+- sumaxin cp
+- sunitinib malate
+- supartz fx
+- supprelin la
+- supreme test
+- sure comfort
+- sure result
+- surebiotic probiotic
+- surgicel fibrillar
+- surgicel snow
+- sutab
+- symbicort
+- sympazan
+- symproic
+- symtuza
+- synarel
+- syndros
+- synjardy
+- synojoynt intra-articular
+- synvisc intra-articular
+- synvisc one
+- syringe
+- syringe avitene
+- systemic decongestants
+- tabloid
+- tabs
+- tacrolimus
+- tadliq
+- tafinlar
+- tagrisso
+- talicia
+- taltz
+- talzenna
+- tamoxifen citrate
+- tamsulosin
+- tandem mobi
+- taperdex
+- tardeoxia
+- tardimaxia
+- tarina fe
+- taron forte
+- taron-c dha
+- taroxia
+- tarpeyo
+- tascenso
+- tasigna
+- tasimelteon
+- tazarotene
+- tecentriq hybreza
+- teglutik
+- telmisartan
+- telmisartan-amlodipine
+- telmisartan-hctz
+- temazepam
+- tembexa
+- tempo refill
+- tempo smart
+- tenofovir disoproxil
+- tepmetko
+- terazosin
+- terbinafine
+- teroderm
+- testone cik
+- testosterone
+- testosterone cypionate
+- testosterone enanthate
+- tetrabenazine
+- tetracaine
+- tetracycline
+- texacort
+- thalitone
+- theophylline
+- thioridazine
+- thiotepa
+- thrivite rx
+- thrombi-gel thrombi-gel
+- thrombin-jmi thrombogen
+- thyquidity
+- thyroid
+- tiagabine
+- tibsovo
+- tice bcg
+- ticovac vaqta
+- tigan
+- tiglutik
+- tilia fe
+- timolol
+- timolol pf
+- timolol-brimon-dorzol-bimatopr
+- timolol-brimon-dorzol-latanopr
+- timolol-brimonidine-dorzolamid
+- timolol-dorzolamid-bimatoprost
+- timolol-dorzolamid-latanoprost
+- tinidazole
+- tiopronin
+- tirosint-sol
+- tisseel
+- tivicay
+- tivicay pd
+- tizanidine
+- tlando
+- tobi podhaler
+- tobradex tobradex
+- tobramycin
+- tobramycin-vancomycin
+- tobrex
+- tofidence
+- tolmetin
+- tolsura
+- tolterodine
+- topidex
+- topiramate
+- toronova ii
+- toronova suik
+- torsemide
+- tosymra
+- touch blood
+- tpoxx
+- tracer ii
+- tramadol
+- trandolapril
+- trandolapril-verapamil
+- tranexamic acid
+- tranylcypromine
+- trazimera
+- trazodone
+- trecator
+- trelstar mixject
+- tremfya
+- tremfya pen
+- treprostinil
+- tresni
+- trexall
+- tri-legest fe
+- tri-vi-floro
+- triamcinolone absorbase
+- triamcinolone acetonide
+- triamcinolone diacetate
+- triamcinolone-bupivacaine
+- triamterene
+- triamterene-hctz
+- triazolam
+- tricitrates
+- trientine
+- trifena pain
+- trifluoperazine
+- trifluridine
+- trigels-f forte
+- trihexyphenidyl
+- triluron intra-articular
+- trimethobenzamide
+- trimethoprim
+- trimipramine
+- trinatal rx
+- trinate
+- trintellix
+- trionex
+- triphasic contraceptives
+- triple complex
+- triple pmb
+- triple pmk
+- tristart dha
+- triumeq
+- triumeq pd
+- trivisc intra-articular
+- tropic-cyclop-pe-keto-propar
+- tropic-cyclopent-pe-ketorolac
+- tropic-cyclopent-pe-ketorolac prefilled
+- tropic-proparaca-pe-ketorolac
+- tropicamide
+- tropicamide-phenylephrine
+- trospium
+- trubrexa
+- trudhesa
+- true metrix
+- trueresult blood
+- truetest test
+- truetrack blood
+- truetrack smart
+- truetrack test
+- tudorza pressair
+- tukysa
+- turalio
+- turqoz
+- tuxarin
+- twice-daily
+- twiist refill
+- twiist starter
+- twyneo
+- tyblume
+- tyenne
+- tyvaso
+- tyvaso dpi
+- tyvaso refill
+- tyvaso starter
+- ubrelvy
+- ultrafoam sponge
+- undecatrex
+- unit dial
+- unzdomdioxiazar
+- urea
+- urea foam
+- urea lotion
+- urea nail
+- urea-salicylic acid
+- uresol
+- uretron
+- uribel
+- urneva
+- uro-mp
+- ustekinumab-ttwe
+- uzedy
+- v-go
+- valacyclovir
+- valganciclovir
+- valproic acid
+- valsartan
+- valsartan hydrochlorothiazide
+- vancomycin
+- vancomycin syrspend
+- vanflyta
+- vanish dental
+- vardenafil
+- varivax
+- varizig
+- varophen
+- vaxchora
+- vaxneuvance
+- velivet
+- velphoro
+- veltassa
+- vemlidy
+- venclexta starting
+- venipuncture phlebotomy
+- venlafaxine
+- venlafaxine besylate
+- venngel one
+- ventavis
+- veopoz
+- verapamil
+- verkazia
+- versacloz
+- verzenio
+- vesicare ls
+- vevye
+- vibrant
+- vibrant starter
+- vigabatrin
+- vigafyde
+- vilazodone
+- vilevev mb
+- vinate dha
+- viorele
+- viracept
+- viread
+- visbiome gi
+- vistogard
+- vit
+- vitafol fe
+- vitafol gummies
+- vitafol ultra
+- vitafol-ob
+- vitafol-ob dha
+- vitafol-one
+- vitamedmd one
+- vitamin deficiency
+- vitrakvi
+- vivaguard ino
+- vivitrol
+- vivotif
+- vizimpro
+- vocabria
+- vonjo
+- voriconazole
+- vosevi
+- vowst
+- vp fc
+- vp gkl
+- vraylar
+- vtama
+- vuity
+- vumerity
+- vyndaqel
+- vyzulta
+- wellpro
+- wera
+- wescap-c dha
+- wescap-pn dha
+- wesnatal dha
+- wesnate dha
+- westab plus
+- westgel dha
+- wezlana
+- wilate
+- winrho sdf
+- xadago
+- xalix
+- xalkori
+- xarah fe
+- xatmep
+- xcopri
+- xdemvy
+- xeljanz
+- xelpros
+- xelstrym
+- xhance
+- xiaflex
+- xiclo
+- xiclofen
+- xifaxan
+- xigduo
+- xiidra
+- xolegel corepak
+- xolegel duo
+- xospata
+- xtampza
+- xtandi
+- xurea
+- xybiotic
+- xyliderm
+- xyntha
+- xyntha solofuse
+- xyosted anorectal
+- xyzbac
+- yesintek
+- yfgn
+- yosprala
+- yuflyma-cd uc
+- yusimry
+- yutiq intravitreal
+- zaleplon
+- zaltrap
+- zalvit
+- zavzpret
+- zejula
+- zelac
+- zelapar
+- zelboraf
+- zembrace symtouch
+- zepatier
+- zeposia starter
+- zeruvia
+- zerviate
+- ziana
+- zilbrysq
+- zilxi
+- zimhi
+- zionodil
+- ziphex
+- ziprasidone
+- zirabev
+- zirgan
+- zithranol
+- zituvimet
+- zoladex
+- zolmitriptan
+- zolpidem
+- zonisade
+- zonisamide
+- ztalmy
+- ztlido
+- zubsolv
+- zydelig
+- zyflo
+- zykadia
+- zylet
+- zynrelef
+- zypitamag

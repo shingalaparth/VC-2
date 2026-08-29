@@ -1,0 +1,28 @@
+FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+
+ARG APP_PORT
+ENV APP_PORT=$APP_PORT
+# MY_NEW_BRAND: Secrets, service endpoints, phone values, and provider credentials are runtime-only.
+# Supply them through Docker Compose or your orchestrator; they are never baked into this image.
+
+ENV WORKDIR="/home/python/app/apps/pipecat-workflow"
+
+# Create app directory
+RUN mkdir -p ${WORKDIR}
+WORKDIR ${WORKDIR}
+
+# Copy dependency files first for better caching
+COPY apps/pipecat-workflow/pyproject.toml ./
+COPY apps/pipecat-workflow/uv.lock ./
+
+# Install dependencies
+RUN uv sync
+
+# Copy application code
+COPY apps/pipecat-workflow .
+
+# Expose port
+EXPOSE ${APP_PORT}
+
+# Run Application
+CMD ["uv", "run", "server.py"]

@@ -1,0 +1,3 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable CoreDNS override reference.
+# The seller-specific private DNS/IP mapping was removed completely.
+# If your deployment needs a private DNS override, create a new ConfigMap using a hostname and IP you own.

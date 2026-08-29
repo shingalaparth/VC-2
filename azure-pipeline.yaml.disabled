@@ -1,0 +1,17 @@
+# MY_NEW_BRAND: Disabled, redacted, non-runnable reference to the seller's former deployment pipeline.
+# All lines are comments and all registry, subscription, cluster, vault, resource, IP, route, and repository identifiers were removed.
+#
+# Original high-level logic retained for rebuilding on infrastructure you control:
+# 1. AgentCleanup — clean the build agent workspace and Docker cache.
+# 2. UpdateKeyVault — read owner-supplied secrets and update the target cluster secret store.
+# 3. Deploy — build each service image, push to REPLACE_WITH_YOUR_REGISTRY, and apply Kubernetes manifests.
+# 4. NetCheck — test service and cluster connectivity using owner-supplied endpoints.
+# 5. NetRoute — configure owner-approved private routes only.
+# 6. Cleanup — remove temporary build artifacts and credentials.
+#
+# Required replacements before recreating a real pipeline:
+# REPLACE_WITH_YOUR_SERVICE_CONNECTION
+# REPLACE_WITH_YOUR_SUBSCRIPTION
+# REPLACE_WITH_YOUR_CLUSTER
+# REPLACE_WITH_YOUR_KEY_VAULT
+# REPLACE_WITH_YOUR_REGISTRY

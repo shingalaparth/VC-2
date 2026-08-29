@@ -1,0 +1,18 @@
+# Egress worker config (use with docker-compose in this folder).
+# LIVEKIT_API_KEY / LIVEKIT_API_SECRET: set in docker-compose env for the egress container.
+#
+# Durable MP4 → Azure Blob: set file_outputs[].filepath (blob name, e.g. recordings/{room_name}-{time}.mp4)
+# and file_outputs[].azure { account_name, account_key, container_name } on each StartRoomCompositeEgress
+# request — not in this file. See README.md and room-composite-egress-azure.example.json.
+#
+# Local debugging: file:///recordings/... in the API + ./recordings volume in compose; mkdir recordings on host.
+
+ws_url: ws://livekit:1124
+log_level: info
+health_port: 7981
+
+redis:
+  address: redis:6379
+  username: ''
+  password: ''
+  db: 0

@@ -1,0 +1,52 @@
+{
+  "name": "@repo/api",
+  "description": "This contains api shared codes for all services",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "rm -rf dist && tspc -p ./tsconfig.json --watch",
+    "build": "tspc -p ./tsconfig.json",
+    "clean": "rm -rf dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@nestjs/common": "11.0.9",
+    "@nestjs/core": "11.0.9",
+    "@nestjs/jwt": "11.0.0",
+    "@nestjs/platform-socket.io": "11.0.9",
+    "@nestjs/swagger": "11.0.3",
+    "@nestjs/typeorm": "11.0.0",
+    "@repo/core": "workspace:*",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/shared": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@socket.io/redis-adapter": "8.3.0",
+    "@swc/cli": "0.5.2",
+    "@swc/core": "1.10.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/eslint": "8.56.12",
+    "@types/node": "20.11.24",
+    "@types/uuid": "9.0.0",
+    "bcryptjs": "^2.4.3",
+    "class-transformer": "0.5.1",
+    "dayjs": "1.11.13",
+    "eslint": "8.57.1",
+    "ioredis": "5.5.0",
+    "jwt-decode": "4.0.0",
+    "mongodb": "7.0.0",
+    "nestjs-zod": "4.2.1",
+    "rxjs": "7.8.1",
+    "socket.io": "4.8.1",
+    "ts-patch": "3.3.0",
+    "typeorm": "0.3.28",
+    "typescript": "5.5.4",
+    "typescript-transform-paths": "3.5.2",
+    "uuid": "9.0.0",
+    "zod": "3.23.8"
+  },
+  "dependencies": {
+    "@nestjs/websockets": "11.0.13"
+  }
+}

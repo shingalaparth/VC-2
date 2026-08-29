@@ -1,0 +1,12 @@
+#!/bin/sh
+
+echo Removing old configuration and virtual environment
+rm -rf env __pycache__
+sleep 1s
+
+echo Installing new configuration and virtual environment
+python3 -m venv env
+. ./env/bin/activate
+./env/bin/pip install -r requirements.txt
+./env/bin/pip install requests flask selenium python-dotenv webdriver-manager
+echo Installing is completed

@@ -1,0 +1,21 @@
+.turbo
+.docker
+.docker/database/**/*
+.docker/database/redis-data/appendonlydir
+.husky
+.github
+node_modules
+
+# MY_NEW_BRAND: Obsolete Minimal template application path removed; no seller/template app is excluded from formatting.
+apps/openai-services
+apps/system-api
+apps/web
+
+.gitignore
+.npmrc
+.nvmrc
+
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+apps/node-bridge/src/infra

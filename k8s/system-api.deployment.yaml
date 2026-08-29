@@ -1,0 +1,73 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+# Starter manifest for the API role of system-api-v2.
+# Serves HTTP (controllers + pipecat status callbacks). Owns DB migrate/sync (api role).
+# Scale horizontally for traffic; a Service + Ingress load-balances requests across replicas.
+#
+# Assumes a Secret `arti-secrets` and ConfigMap `arti-config` hold the DB/Redis/LiveKit/pipecat # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+# env (the same keys docker-compose.prod.yaml passes). Replace IMAGE and host before applying.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: system-api
+  labels: { app: system-api, role: api }
+spec:
+  replicas: 2
+  selector:
+    matchLabels: { app: system-api }
+  template:
+    metadata:
+      labels: { app: system-api, role: api }
+    spec:
+      containers:
+        - name: system-api
+          image: IMAGE # e.g. registry/arti-system-api-v2:TAG (built from Dockerfile.system-api-v2) # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          ports:
+            - containerPort: 7022
+          env:
+            - name: DB_RUN_MIGRATIONS
+              value: 'true' # api owns schema migrate/sync
+            - name: APP_PORT
+              value: '7022'
+            - name: APP_HOSTNAME
+              value: '0.0.0.0'
+          envFrom:
+            - secretRef: { name: arti-secrets } # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+            - configMapRef: { name: arti-config } # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+          # The api role serves "/" -> 204, ideal for probes.
+          readinessProbe:
+            httpGet: { path: /, port: 7022 }
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: { path: /, port: 7022 }
+            initialDelaySeconds: 20
+            periodSeconds: 15
+          resources:
+            requests: { cpu: '250m', memory: '256Mi' }
+            limits: { cpu: '1', memory: '512Mi' }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: system-api
+spec:
+  selector: { app: system-api }
+  ports:
+    - port: 80
+      targetPort: 7022
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: system-api
+spec:
+  rules:
+    - host: api.example.com # replace with your host
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: system-api
+                port: { number: 80 }

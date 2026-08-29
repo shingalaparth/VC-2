@@ -1,0 +1,55 @@
+# Root
+.dockerignore
+
+# Global
+**/README.md
+test-report.xml
+dist
+coverage
+.husky
+.github
+
+# packages
+packages/eslint-config/node_modules
+packages/typescript-config/node_modules
+packages/ui/dist
+packages/ui/node_modules
+
+# web-admin
+apps/web-admin/.turbo
+apps/web-admin/dist
+apps/web-admin/node_modules
+apps/web-admin/.env*
+
+# system-api
+apps/system-api/.turbo
+apps/system-api-v2/dist
+apps/system-api/node_modules
+apps/system-api/.env*
+
+# openai-services
+apps/openai-services/.turbo
+apps/openai-services/build
+apps/openai-services/dist
+apps/openai-services/coverage
+apps/openai-services/logs
+apps/openai-services/node_modules
+apps/openai-services/.env*
+
+# system-api-v2
+apps/system-api-v2/.turbo
+apps/system-api-v2/dist
+apps/system-api-v2/node_modules
+apps/system-api-v2/.env*
+
+# job-scheduler-service
+apps/job-scheduler-service/node_modules
+apps/job-scheduler-service/dist
+apps/job-scheduler-service/.turbo
+
+# py-api
+apps/py-api/__pycache__
+apps/py-api/env
+apps/py-api/.env*
+apps/py-api/sessions.db
+apps/py-api/package.json

@@ -1,0 +1,42 @@
+FROM node:22.16.0-alpine
+
+ARG PORT
+ENV PORT=${PORT}
+ARG PORT_RANGE
+ENV PORT_RANGE=${PORT_RANGE}
+ARG AMI_PORT
+ENV AMI_PORT=${AMI_PORT}
+
+# TODO: we need to remove this later (bypass the corepack signature issue https://github.com/nodejs/corepack/issues/612)
+ARG COREPACK_INTEGRITY_KEYS
+ENV COREPACK_INTEGRITY_KEYS=0
+
+ENV WORKDIR="/home/node/app"
+ENV PNPM_HOME="/pnpm"
+ENV PATH="$PNPM_HOME:$PATH"
+RUN corepack enable && corepack prepare pnpm@9.15.5 --activate
+
+WORKDIR ${WORKDIR}
+RUN mkdir -p ${WORKDIR}/apps/node-bridge
+
+# Root files
+COPY turbo.json ${WORKDIR}/turbo.json
+COPY package.json ${WORKDIR}/package.json
+COPY pnpm-lock.yaml ${WORKDIR}/pnpm-lock.yaml
+COPY pnpm-workspace.yaml ${WORKDIR}/pnpm-workspace.yaml
+COPY .npmrc ${WORKDIR}/.npmrc
+# Project files
+COPY apps/node-bridge/package.json ${WORKDIR}/apps/node-bridge/package.json
+RUN NODE_ENV=development pnpm install --frozen-lockfile --ignore-scripts
+
+COPY apps/node-bridge ${WORKDIR}/apps/node-bridge
+
+# Create logs directory and set proper permissions
+RUN mkdir -p ${WORKDIR}/logs && chown -R node:node ${WORKDIR}/logs
+
+EXPOSE ${PORT} ${AMI_PORT}
+
+USER node
+RUN whoami
+
+CMD [ "node", "apps/node-bridge/src/index.js" ]

@@ -1,0 +1,50 @@
+# MY_NEW_BRAND: KEEP — arti-* names here are linked Kubernetes identifiers; renaming only one side would break selectors, secrets, or networking.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: selenium
+  labels:
+    io.kompose.service: selenium
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: selenium
+      io.kompose.service: selenium
+  template:
+    metadata:
+      labels:
+        app: selenium
+        io.kompose.service: selenium
+        io.kompose.network/s-arti-aio-net: 'true' # MY_NEW_BRAND: KEEP — linked internal identifier; coordinated renaming is required to avoid breaking deployment references.
+    spec:
+      containers:
+        - name: selenium
+          image: selenium/standalone-chrome
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: SE_NODE_SESSION_TIMEOUT
+              value: '600'
+          ports:
+            - containerPort: 4444
+          readinessProbe:
+            httpGet:
+              path: /wd/hub/status
+              port: 4444
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /wd/hub/status
+              port: 4444
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3
+          volumeMounts:
+            - name: dshm
+              mountPath: /dev/shm
+      volumes:
+        - name: dshm
+          emptyDir:
+            medium: Memory
